@@ -1,3 +1,14 @@
-.superpowers/
+﻿.superpowers/
 __pycache__/
 .pytest_cache/
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.lck
+hardware/build/
+case/build/
+firmware/build/
+firmware/managed_components/
+firmware/sdkconfig
+firmware/sdkconfig.old
+firmware/test_host/build/
