@@ -28,7 +28,7 @@
 		)
 		)
 		)
-		(property "Footprint" "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm"
+		(property "Footprint" "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm_ThermalVias"
 		(at 0 0 0)
 		(show_name no)
 		(do_not_autoplace no)
@@ -477,7 +477,7 @@
 		)
 		)
 		(property "Value" "NS4168"
-		(at 0 -12.7 0)
+		(at 0 -15.24 0)
 		(show_name no)
 		(do_not_autoplace no)
 		(effects
@@ -486,7 +486,7 @@
 		)
 		)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm_ThermalVias"
 		(at 0 0 0)
 		(show_name no)
 		(do_not_autoplace no)
@@ -508,7 +508,7 @@
 		)
 		)
 		)
-		(property "Description" "I2S input 2.5W mono class-D audio amplifier, SOP-8"
+		(property "Description" "I2S input 2.5W mono class-D audio amplifier, ESOP-8 with exposed pad (pin 9 EP = GND)"
 		(at 0 0 0)
 		(show_name no)
 		(do_not_autoplace no)
@@ -670,6 +670,24 @@
 			)
 			)
 			(number "5"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+			(pin power_in line
+			(at 0 -12.7 90)
+			(length 2.54)
+			(name "EP"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "9"
 			(effects
 			(font
 			(size 1.27 1.27)

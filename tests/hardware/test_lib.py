@@ -45,13 +45,15 @@ def test_symbols_have_named_pins():
     assert [sexpr.find(sym, "property")[1]] == ["Reference"]
     fp = [x for x in sexpr.find_all(sym, "property") if x[1] == "Footprint"][0][2]
     assert fp.startswith("Package_SO:SOIC-8-1EP")
+    assert pins("NS4168")[0] and [x for x in sexpr.find_all(pins("NS4168")[0], "property") if x[1] == "Footprint"][0][2] == fp
 
     _, p = pins("FS8205A")
     assert {"D", "S1", "G1", "G2", "S2"} <= names(p)
     assert [p[str(i)][0] for i in range(1, 9)] == ["D", "S1", "S1", "G1", "G2", "S2", "S2", "D"]
 
     _, p = pins("NS4168")
-    assert names(p) == {"CTRL", "LRCLK", "BCLK", "SDATA", "VDD", "GND", "VOP", "VON"}
+    assert names(p) == {"CTRL", "LRCLK", "BCLK", "SDATA", "VDD", "GND", "VOP", "VON", "EP"}
+    assert p["9"] == ("EP", "power_in")
     assert p["6"][0] == "VDD" and p["6"][1] == "power_in"
     assert p["7"][1] == "power_in" and p["8"][0] == "VOP" and p["5"][0] == "VON"
 
