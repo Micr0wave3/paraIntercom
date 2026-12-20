@@ -1,70 +1,92 @@
 """Minimal KiCad S-expression reader/writer.
 
-Nodes are nested lists; quoted strings and bare atoms both become `str`
-(numbers stay strings).
+Nodes are nested lists of `str`. Numbers stay strings.
+
+Quoting is preserved: `parse` returns tokens that were quoted in the source as
+`QStr` and bare tokens as `Atom` (both are `str` subclasses, equal to plain
+strings). `dumps` writes `QStr` quoted and `Atom` bare, so parse -> dumps
+reproduces the original token stream exactly. A plain `str` (built by
+generator code) is written bare only if it is a number or a keyword matching
+`[a-z_][a-z0-9_]*`; everything else is written quoted.
 """
 import re
 
-_ATOM = re.compile(r"^[A-Za-z0-9_.+\-*/:${}~!?<>=,|&@%^#\[\]\\]+$")
+_KEYWORD = re.compile(r"^[a-z_][a-z0-9_]*$")
 _NUMBER = re.compile(r"^[+-]?(\d+\.?\d*|\.\d+)$")
 
 
-def parse(text):
+class QStr(str):
+    """A string that was (or must be) written in double quotes."""
+
+
+class Atom(str):
+    """A bare token that is written without quotes."""
+
+
+def tokenize(text):
+    """Yield (kind, value) with kind in '(' ')' 'atom' 'str'."""
     pos = 0
     n = len(text)
-    stack = []
-    result = None
     while pos < n:
         c = text[pos]
         if c in " \t\r\n":
             pos += 1
-        elif c == "(":
-            stack.append([])
+        elif c in "()":
+            yield (c, c)
             pos += 1
-        elif c == ")":
+        elif c == '"':
+            pos += 1
+            buf = []
+            while True:
+                if pos >= n:
+                    raise ValueError("unterminated string")
+                ch = text[pos]
+                if ch == "\\" and pos + 1 < n:
+                    nxt = text[pos + 1]
+                    buf.append({"n": "\n", "t": "\t"}.get(nxt, nxt))
+                    pos += 2
+                elif ch == '"':
+                    pos += 1
+                    break
+                else:
+                    buf.append(ch)
+                    pos += 1
+            yield ("str", "".join(buf))
+        else:
+            start = pos
+            while pos < n and text[pos] not in " \t\r\n()":
+                pos += 1
+            yield ("atom", text[start:pos])
+
+
+def parse(text):
+    stack = []
+    result = None
+    for kind, val in tokenize(text):
+        if kind == "(":
+            stack.append([])
+        elif kind == ")":
             if not stack:
-                raise ValueError("unbalanced ')' at %d" % pos)
+                raise ValueError("unbalanced ')'")
             node = stack.pop()
             if stack:
                 stack[-1].append(node)
             else:
                 result = node
-            pos += 1
         else:
-            if c == '"':
-                pos += 1
-                buf = []
-                while True:
-                    if pos >= n:
-                        raise ValueError("unterminated string")
-                    ch = text[pos]
-                    if ch == "\\" and pos + 1 < n:
-                        nxt = text[pos + 1]
-                        buf.append({"n": "\n", "t": "\t"}.get(nxt, nxt))
-                        pos += 2
-                    elif ch == '"':
-                        pos += 1
-                        break
-                    else:
-                        buf.append(ch)
-                        pos += 1
-                tok = "".join(buf)
-            else:
-                start = pos
-                while pos < n and text[pos] not in " \t\r\n()":
-                    pos += 1
-                tok = text[start:pos]
             if not stack:
-                raise ValueError("token outside list: %r" % tok)
-            stack[-1].append(tok)
+                raise ValueError("token outside list: %r" % val)
+            stack[-1].append(QStr(val) if kind == "str" else Atom(val))
     if stack:
         raise ValueError("unbalanced '('")
     return result
 
 
 def _atom(s):
-    if _ATOM.match(s) and (_NUMBER.match(s) or s[0].isalpha() or s[0] == "_"):
-        return s
+    if isinstance(s, Atom):
+        return str(s)
+    if not isinstance(s, QStr) and (_NUMBER.match(s) or _KEYWORD.match(s)):
+        return str(s)
     esc = s.replace("\\", "\\\\").replace('"', '\\"').replace("\n", "\\n")
     return '"' + esc + '"'
 

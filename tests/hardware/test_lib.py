@@ -84,6 +84,26 @@ def test_hotswap_footprint():
     assert ([2.54, -5.08], 3.0) in npth
     assert ([5.08, 0.0], 1.75) in npth and ([-5.08, 0.0], 1.75) in npth
     assert len(npth) == 5
+    # every pad's copper extent lies inside the courtyard of its side
+    fp = read(FP)
+    crt = {}
+    for r in sexpr.find_all(fp, "fp_rect"):
+        layer = sexpr.find(r, "layer")[1]
+        if layer.endswith("CrtYd"):
+            a = [float(v) for v in sexpr.find(r, "start")[1:3]]
+            b = [float(v) for v in sexpr.find(r, "end")[1:3]]
+            crt[layer] = (min(a[0], b[0]), min(a[1], b[1]), max(a[0], b[0]), max(a[1], b[1]))
+    assert set(crt) == {"F.CrtYd", "B.CrtYd"}
+    for _, kind, at, size, _, _ in ps:
+        box = crt["B.CrtYd" if kind == "smd" else "F.CrtYd"]
+        x0, y0 = at[0] - size[0] / 2, at[1] - size[1] / 2
+        x1, y1 = at[0] + size[0] / 2, at[1] + size[1] / 2
+        assert box[0] <= x0 and box[1] <= y0 and x1 <= box[2] and y1 <= box[3], (at, size, box)
+    for _, kind, at, size, _, _ in ps:
+        if kind == "smd":
+            b = crt["B.CrtYd"]
+            assert at[0] - size[0] / 2 - b[0] >= 0.25 - 1e-9
+            assert b[2] - (at[0] + size[0] / 2) >= 0.25 - 1e-9
 
 
 def test_kicad_cli_reads_libs(tmp_path):
@@ -99,3 +119,47 @@ def test_kicad_cli_reads_libs(tmp_path):
     assert r.returncode == 0, r.stderr
     assert len(list(out2.glob("*.svg"))) == 1
     assert "Error" not in r.stdout + r.stderr and "arning" not in r.stdout + r.stderr
+
+
+STOCK_FP = os.path.join(
+    os.path.dirname(os.path.dirname(find_tools()["kicad_cli"])),
+    "share", "kicad", "footprints", "Package_SO.pretty",
+    "SOIC-8_3.9x4.9mm_P1.27mm.kicad_mod")
+
+
+def test_sexpr_roundtrip_real_files(tmp_path):
+    for path in (SYM, FP, STOCK_FP):
+        with open(path, encoding="utf-8") as f:
+            text = f.read()
+        tree = sexpr.parse(text)
+        dumped = sexpr.dumps(tree) + "\n"
+        assert sexpr.parse(dumped) == tree
+        # identical token stream including quoted vs bare
+        assert list(sexpr.tokenize(dumped)) == list(sexpr.tokenize(text)), path
+    # plain str from generator code: quoted unless number/keyword
+    assert sexpr.dumps(["name", "TEMP", "yes", "1.5", "Package_SO:X"]) == \
+        '(name "TEMP" yes 1.5 "Package_SO:X")'
+
+    cli = find_tools()["kicad_cli"]
+    with open(SYM, encoding="utf-8") as f:
+        sym_out = tmp_path / "re.kicad_sym"
+        sym_out.write_text(sexpr.dumps(sexpr.parse(f.read())) + "\n", encoding="utf-8", newline="\n")
+    svg = tmp_path / "svg"
+    svg.mkdir()
+    r = subprocess.run([cli, "sym", "export", "svg", str(sym_out), "-o", str(svg)],
+                       capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr
+    assert len(list(svg.glob("*.svg"))) == 3
+    assert "rror" not in r.stdout + r.stderr and "arning" not in r.stdout + r.stderr
+    pretty = tmp_path / "re.pretty"
+    pretty.mkdir()
+    with open(FP, encoding="utf-8") as f:
+        (pretty / os.path.basename(FP)).write_text(
+            sexpr.dumps(sexpr.parse(f.read())) + "\n", encoding="utf-8", newline="\n")
+    svg2 = tmp_path / "svg2"
+    svg2.mkdir()
+    r = subprocess.run([cli, "fp", "export", "svg", str(pretty), "-o", str(svg2)],
+                       capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr
+    assert len(list(svg2.glob("*.svg"))) == 1
+    assert "rror" not in r.stdout + r.stderr and "arning" not in r.stdout + r.stderr
