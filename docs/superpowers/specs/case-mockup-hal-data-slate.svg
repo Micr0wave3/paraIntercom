@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="530" viewBox="0 0 680 530" role="img"><title>paraIntercom approved case mockup: HAL-inspired data slate, neutral colours (scale 1.6 px per mm; front 100 x 165 mm)</title>
+<style>.ts{font:12px sans-serif;fill:#555}.th{font:500 14px sans-serif;fill:#222}.leader{stroke:#888;stroke-width:0.5;stroke-dasharray:3 3;fill:none}</style>
+<rect width="680" height="530" fill="#ffffff"/>
+<polygon points="120,40 280,40 280,280 256,304 120,304" fill="#1a1a1a"/>
+<rect x="120" y="40" width="160" height="62" fill="#b9bcc0"/>
+<line x1="120" y1="48" x2="280" y2="48" stroke="#a9acb0"/><line x1="120" y1="58" x2="280" y2="58" stroke="#c6c9cc"/><line x1="120" y1="68" x2="280" y2="68" stroke="#a9acb0"/><line x1="120" y1="78" x2="280" y2="78" stroke="#c6c9cc"/><line x1="120" y1="88" x2="280" y2="88" stroke="#a9acb0"/><line x1="120" y1="98" x2="280" y2="98" stroke="#c6c9cc"/>
+<rect x="134" y="52" width="84" height="38" rx="2" fill="#05080a" stroke="#6e7175"/>
+<rect x="142" y="61" width="46" height="5" fill="#e6e6e6"/><rect x="142" y="72" width="64" height="5" fill="#8c8c8c"/><rect x="142" y="80" width="30" height="4" fill="#8c8c8c"/>
+<circle cx="236" cy="90" r="2.5" fill="#2a2a2a"/>
+<g stroke="#333" stroke-width="2"><line x1="126" y1="118" x2="134" y2="118"/><line x1="126" y1="128" x2="134" y2="128"/><line x1="126" y1="138" x2="134" y2="138"/><line x1="126" y1="148" x2="134" y2="148"/><line x1="126" y1="158" x2="134" y2="158"/><line x1="126" y1="168" x2="134" y2="168"/><line x1="126" y1="178" x2="134" y2="178"/><line x1="126" y1="188" x2="134" y2="188"/><line x1="126" y1="198" x2="134" y2="198"/><line x1="126" y1="208" x2="134" y2="208"/><line x1="126" y1="218" x2="134" y2="218"/><line x1="126" y1="228" x2="134" y2="228"/><line x1="126" y1="238" x2="134" y2="238"/><line x1="126" y1="248" x2="134" y2="248"/><line x1="126" y1="258" x2="134" y2="258"/><line x1="126" y1="268" x2="134" y2="268"/><line x1="126" y1="278" x2="134" y2="278"/><line x1="126" y1="288" x2="134" y2="288"/></g>
+<circle cx="204" cy="176" r="47" fill="#c8cacc"/><circle cx="204" cy="176" r="41" fill="#222222"/>
+<g fill="none" stroke="#0b0b0b" stroke-width="3"><circle cx="204" cy="176" r="35" stroke-dasharray="10 3"/><circle cx="204" cy="176" r="28" stroke-dasharray="9 3"/><circle cx="204" cy="176" r="21" stroke-dasharray="8 3"/><circle cx="204" cy="176" r="14" stroke-dasharray="7 3"/></g>
+<circle cx="204" cy="176" r="7" fill="#5a5a5a"/><circle cx="202" cy="174" r="2" fill="#d0d0d0"/>
+<rect x="189" y="248" width="30" height="30" rx="4" fill="#3a3a3a" stroke="#8a8a8a"/><rect x="194" y="252" width="20" height="20" rx="3" fill="#4a4a4a"/>
+<rect x="190" y="301" width="22" height="5" rx="2" fill="#0b0b0b"/>
+<circle cx="268" cy="52" r="29" fill="#0b0b0b"/><circle cx="268" cy="52" r="26" fill="#2b2b2b"/><circle cx="268" cy="52" r="24" fill="none" stroke="#8a8a8a" stroke-width="3" stroke-dasharray="1.5 3"/><line x1="268" y1="34" x2="268" y2="44" stroke="#d0d0d0" stroke-width="2"/>
+<line class="leader" x1="300" y1="46" x2="320" y2="46"/><text class="ts" x="326" y="50">Flush corner knob (rim exposed past top and right edges)</text>
+<line class="leader" x1="240" y1="92" x2="320" y2="112"/><text class="ts" x="326" y="116">Mic hole</text>
+<line class="leader" x1="253" y1="176" x2="320" y2="176"/><text class="ts" x="326" y="180">Speaker grille as the eye (grey lens, not red)</text>
+<line class="leader" x1="221" y1="263" x2="320" y2="263"/><text class="ts" x="326" y="267">Talk key (MX switch, 1u keycap)</text>
+<line class="leader" x1="270" y1="292" x2="320" y2="300"/><text class="ts" x="326" y="304">Cut corner</text>
+<line class="leader" x1="114" y1="70" x2="132" y2="70"/><text class="ts" x="110" y="74" text-anchor="end">White OLED</text>
+<line class="leader" x1="114" y1="198" x2="124" y2="198"/><text class="ts" x="110" y="202" text-anchor="end">Ribbed edge</text>
+<text class="ts" x="201" y="330" text-anchor="middle">USB-C on bottom edge</text>
+<text class="th" x="40" y="372">Flush knob, side section</text>
+<text class="ts" x="170" y="410">Front face</text>
+<rect x="160" y="418" width="300" height="6" fill="#3a3f4a"/>
+<rect x="520" y="418" width="6" height="56" fill="#3a3f4a"/>
+<rect x="436" y="418" width="98" height="10" rx="1" fill="#8a8a8a"/>
+<rect x="481" y="428" width="8" height="22" fill="#5e5e5e"/>
+<rect x="465" y="450" width="40" height="16" rx="2" fill="#444"/>
+<rect x="160" y="466" width="360" height="6" fill="#1f6f43"/>
+<text class="ts" x="436" y="410">Knob top flush with face</text>
+<text class="ts" x="540" y="428">Rim exposed</text>
+<text class="ts" x="300" y="458">Encoder</text>
+<text class="ts" x="170" y="490">PCB (or panel-mounted encoder, builder's call)</text>
+</svg>
