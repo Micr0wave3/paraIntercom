@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "paraIntercom")(type "KiCad")(uri "${KIPRJMOD}/lib/paraIntercom.kicad_sym")(options "")(descr "paraIntercom project symbols"))
+)

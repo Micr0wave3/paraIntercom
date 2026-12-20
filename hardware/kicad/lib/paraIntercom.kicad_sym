@@ -1,0 +1,683 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "kicad_symbol_editor")
+	(generator_version "10.0")
+	(symbol "TP4056"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+		(at 0 12.7 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+		(font
+		(size 1.27 1.27)
+		)
+		)
+		)
+		(property "Value" "TP4056"
+		(at 0 -15.24 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+		(font
+		(size 1.27 1.27)
+		)
+		)
+		)
+		(property "Footprint" "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm"
+		(at 0 0 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(hide yes)
+		(effects
+		(font
+		(size 1.27 1.27)
+		)
+		)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C16581.html"
+		(at 0 0 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(hide yes)
+		(effects
+		(font
+		(size 1.27 1.27)
+		)
+		)
+		)
+		(property "Description" "1A standalone linear Li-ion battery charger, ESOP-8 with exposed pad (pin 9 EP = GND)"
+		(at 0 0 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(hide yes)
+		(effects
+		(font
+		(size 1.27 1.27)
+		)
+		)
+		)
+		(symbol "TP4056_0_1"
+		(rectangle
+		(start -5.08 10.16)
+		(end 5.08 -10.16)
+		(stroke
+		(width 0.254)
+		(type default)
+		)
+		(fill
+		(type background)
+		)
+		)
+		)
+		(symbol "TP4056_1_1"
+			(pin input line
+			(at -7.62 7.62 0)
+			(length 2.54)
+			(name "TEMP"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "1"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+			(pin passive line
+			(at -7.62 2.54 0)
+			(length 2.54)
+			(name "PROG"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "2"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+			(pin power_in line
+			(at -7.62 -2.54 0)
+			(length 2.54)
+			(name "GND"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "3"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+			(pin power_in line
+			(at -7.62 -7.62 0)
+			(length 2.54)
+			(name "VCC"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "4"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+			(pin input line
+			(at 7.62 7.62 180)
+			(length 2.54)
+			(name "CE"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "8"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+			(pin open_collector line
+			(at 7.62 2.54 180)
+			(length 2.54)
+			(name "CHRG"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "7"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+			(pin open_collector line
+			(at 7.62 -2.54 180)
+			(length 2.54)
+			(name "STDBY"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "6"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+			(pin passive line
+			(at 7.62 -7.62 180)
+			(length 2.54)
+			(name "BAT"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "5"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+			(pin passive line
+			(at 0 -12.7 90)
+			(length 2.54)
+			(name "EP"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "9"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "FS8205A"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+		(at 0 12.7 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+		(font
+		(size 1.27 1.27)
+		)
+		)
+		)
+		(property "Value" "FS8205A"
+		(at 0 -12.7 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+		(font
+		(size 1.27 1.27)
+		)
+		)
+		)
+		(property "Footprint" "Package_SO:TSSOP-8_4.4x3mm_P0.65mm"
+		(at 0 0 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(hide yes)
+		(effects
+		(font
+		(size 1.27 1.27)
+		)
+		)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C32254.html"
+		(at 0 0 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(hide yes)
+		(effects
+		(font
+		(size 1.27 1.27)
+		)
+		)
+		)
+		(property "Description" "Dual N-channel MOSFET battery protection switch, TSSOP-8 (common drain pins 1 and 8)"
+		(at 0 0 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(hide yes)
+		(effects
+		(font
+		(size 1.27 1.27)
+		)
+		)
+		)
+		(symbol "FS8205A_0_1"
+		(rectangle
+		(start -5.08 10.16)
+		(end 5.08 -10.16)
+		(stroke
+		(width 0.254)
+		(type default)
+		)
+		(fill
+		(type background)
+		)
+		)
+		)
+		(symbol "FS8205A_1_1"
+			(pin passive line
+			(at -7.62 7.62 0)
+			(length 2.54)
+			(name "D"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "1"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+			(pin passive line
+			(at -7.62 2.54 0)
+			(length 2.54)
+			(name "S1"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "2"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+			(pin passive line
+			(at -7.62 -2.54 0)
+			(length 2.54)
+			(name "S1"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "3"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+			(pin input line
+			(at -7.62 -7.62 0)
+			(length 2.54)
+			(name "G1"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "4"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+			(pin passive line
+			(at 7.62 7.62 180)
+			(length 2.54)
+			(name "D"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "8"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+			(pin passive line
+			(at 7.62 2.54 180)
+			(length 2.54)
+			(name "S2"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "7"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+			(pin passive line
+			(at 7.62 -2.54 180)
+			(length 2.54)
+			(name "S2"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "6"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+			(pin input line
+			(at 7.62 -7.62 180)
+			(length 2.54)
+			(name "G2"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "5"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "NS4168"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+		(at 0 12.7 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+		(font
+		(size 1.27 1.27)
+		)
+		)
+		)
+		(property "Value" "NS4168"
+		(at 0 -12.7 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+		(font
+		(size 1.27 1.27)
+		)
+		)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(at 0 0 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(hide yes)
+		(effects
+		(font
+		(size 1.27 1.27)
+		)
+		)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C910588.html"
+		(at 0 0 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(hide yes)
+		(effects
+		(font
+		(size 1.27 1.27)
+		)
+		)
+		)
+		(property "Description" "I2S input 2.5W mono class-D audio amplifier, SOP-8"
+		(at 0 0 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(hide yes)
+		(effects
+		(font
+		(size 1.27 1.27)
+		)
+		)
+		)
+		(symbol "NS4168_0_1"
+		(rectangle
+		(start -5.08 10.16)
+		(end 5.08 -10.16)
+		(stroke
+		(width 0.254)
+		(type default)
+		)
+		(fill
+		(type background)
+		)
+		)
+		)
+		(symbol "NS4168_1_1"
+			(pin input line
+			(at -7.62 7.62 0)
+			(length 2.54)
+			(name "CTRL"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "1"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+			(pin input line
+			(at -7.62 2.54 0)
+			(length 2.54)
+			(name "LRCLK"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "2"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+			(pin input line
+			(at -7.62 -2.54 0)
+			(length 2.54)
+			(name "BCLK"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "3"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+			(pin input line
+			(at -7.62 -7.62 0)
+			(length 2.54)
+			(name "SDATA"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "4"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+			(pin output line
+			(at 7.62 7.62 180)
+			(length 2.54)
+			(name "VOP"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "8"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+			(pin power_in line
+			(at 7.62 2.54 180)
+			(length 2.54)
+			(name "GND"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "7"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+			(pin power_in line
+			(at 7.62 -2.54 180)
+			(length 2.54)
+			(name "VDD"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "6"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+			(pin output line
+			(at 7.62 -7.62 180)
+			(length 2.54)
+			(name "VON"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			(number "5"
+			(effects
+			(font
+			(size 1.27 1.27)
+			)
+			)
+			)
+			)
+		)
+		(embedded_fonts no)
+	)
+)

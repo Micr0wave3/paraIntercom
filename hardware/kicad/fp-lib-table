@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "paraIntercom")(type "KiCad")(uri "${KIPRJMOD}/lib/paraIntercom.pretty")(options "")(descr "paraIntercom project footprints"))
+)
