@@ -53,3 +53,20 @@ def test_build_outputs():
         assert lo[2] == pytest.approx(0, abs=0.01), part + " is not on the bed"
     for view in ("front", "back", "exploded"):
         assert os.path.getsize(os.path.join(RENDERS, view + ".png")) > 10000, view
+
+
+def test_write_stl_is_canonical(tmp_path):
+    # CGAL emits the same triangles in a different order on every run; the
+    # committed STLs must not change unless the geometry does.
+    tris = [[(0, 0, 0), (1, 0, 0), (0, 1, 0)], [(0, 0, 0), (0, 0, 1), (1, 0, 0)],
+            [(0, 0, 0), (0, 1, 0), (0, 0, 1)], [(1, 0, 0), (0, 0, 1), (0, 1, 0)]]
+    shuffled = [tris[2][1:] + tris[2][:1], tris[0], tris[3][2:] + tris[3][:2], tris[1]]
+    a, b = str(tmp_path / "a.stl"), str(tmp_path / "b.stl")
+    scad.write_stl(a, tris)
+    scad.write_stl(b, shuffled)
+    assert open(a, "rb").read() == open(b, "rb").read()
+    assert scad.stl_volume(a) == pytest.approx(-1 / 6) or scad.stl_volume(a) == pytest.approx(1 / 6)
+    # winding is kept: same signed volume as the input order
+    c = str(tmp_path / "c.stl")
+    scad.write_stl(c, [list(reversed(t)) for t in tris])
+    assert scad.stl_volume(c) == pytest.approx(-scad.stl_volume(a))

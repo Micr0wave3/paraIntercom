@@ -80,8 +80,21 @@ def read_triangles(path):
     return [[tuple(p) for p in tri] for tri in _triangles(path)]
 
 
+def canonical(triangles):
+    """The same triangles in a fixed order: each starts at its smallest
+    vertex (cyclic rotation, so the winding is kept), then sorted."""
+    out = []
+    for tri in triangles:
+        tri = [tuple(float(v) for v in p) for p in tri]
+        i = tri.index(min(tri))
+        out.append(tri[i:] + tri[:i])
+    return sorted(out)
+
+
 def write_stl(path, triangles, name=b"paraIntercom"):
-    """Write a binary STL (normals recomputed)."""
+    """Write a binary STL (normals recomputed), triangles in canonical order
+    so the same geometry always gives the same bytes."""
+    triangles = canonical(triangles)
     with open(path, "wb") as f:
         f.write(name.ljust(80, b" ")[:80])
         f.write(struct.pack("<I", len(triangles)))

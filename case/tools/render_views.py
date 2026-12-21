@@ -32,7 +32,9 @@ VIEWS = {
 def inplace_stls(parts=PARTS):
     os.makedirs(INPLACE, exist_ok=True)
     for part in parts:
-        scad.render(ASSEMBLY, os.path.join(INPLACE, part + ".stl"), {"PART": part})
+        out = os.path.join(INPLACE, part + ".stl")
+        scad.render(ASSEMBLY, out, {"PART": part})
+        scad.write_stl(out, scad.read_triangles(out))   # canonical order: reproducible renders
 
 
 def render_view(name, out_dir=RENDERS):
