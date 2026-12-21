@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>paraIntercom setup</title>
+<style>
+body{background:#000;color:#fff;font-family:monospace;max-width:28em;margin:2em auto;padding:0 1em}
+input{display:block;width:100%;box-sizing:border-box;margin:.3em 0 1em;padding:.5em;
+background:#000;color:#fff;border:1px solid #fff;font-family:monospace;font-size:1em}
+button{padding:.6em 1.5em;background:#fff;color:#000;border:0;font-family:monospace;font-size:1em}
+.err{border:1px solid #fff;padding:.5em;margin-bottom:1em}
+.err:empty{display:none}
+</style></head>
+<body>
+<h1>paraIntercom</h1>
+<p>Connect this unit to your home Wi-Fi (2.4 GHz) and give it a name.</p>
+<div class="err">%ERROR%</div>
+<form method="post" action="/save">
+<label>Wi-Fi name<input name="ssid" maxlength="32" required></label>
+<label>Wi-Fi password<input name="pass" type="password" maxlength="64"></label>
+<label>Name of this unit (e.g. Kitchen)<input name="name" maxlength="15" required></label>
+<button type="submit">Save and restart</button>
+</form>
+</body></html>
