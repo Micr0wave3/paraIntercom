@@ -36,7 +36,7 @@ _RES = {
     "2k": ("0805W8F2001T5E", "C17604"),
     "4.7k": ("0805W8F4701T5E", "C17673"),
     "10k": ("0805W8F1002T5E", "C17414"),
-    "100k": ("0805W8F1003T5E", "C17407"),
+    "100k": ("0805W8F1003T5E", "C149504"),
     "150k": ("0805W8F1503T5E", "C17470"),
     "1M": ("0805W8F1004T5E", "C17514"),
 }
@@ -107,7 +107,7 @@ _add("BT1", "Device:Battery_Cell", "18650",
      "Battery:BatteryHolder_Keystone_1042_1x18650",
      "1042P", "Keystone Electronics", "",
      "18650 SMT battery holder (cell not included)", side="B",
-     Supplier="DigiKey 36-1042P-ND (or an AliExpress Keystone-1042-compatible holder)")
+     Supplier="DigiKey", Supplier_PN="36-1042P-ND")
 _add("U3", "Battery_Management:DW01A", "DW01A", SOT23_6,
      "DW01A", "PUOLOP", "C351410", "Li-ion protection IC (over/under-voltage, over-current)")
 _r("R5", "100", "Power", "DW01A supply filter")
@@ -170,7 +170,7 @@ for ref, value in (("SW2", "BOOT"), ("SW3", "RESET")):
          side="B", region="MCU")
 _add("J6", "Connector_Generic:Conn_01x04", "DEBUG UART",
      "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
-     "1x4 2.54 mm pin header", "generic", "",
+     "KH-2.54PH180-1X4P-L11.5", "Kinghelm", "C2905435",
      "Debug UART header (not fitted)", side="B", region="MCU", DNP="yes")
 
 # GPIO table: net -> ESP32-S3 GPIO number (single source for pins.h).
@@ -270,6 +270,15 @@ connect("ENC_A", ("J3", "1"), ("R18", "1"), ("C16", "1"))
 connect("ENC_B", ("J3", "3"), ("R19", "1"), ("C17", "1"))
 connect("ENC_SW", ("J3", "4"), ("R20", "1"), ("C18", "1"))
 connect("TALK_KEY", ("SW1", "1"), ("R21", "1"), ("C19", "1"))
+
+# BOM notes (not schematic fields): checks the owner should make before ordering
+# or soldering. make_bom.py adds "DNP" for not-fitted parts itself.
+BOM_NOTES = {
+    "U4": "verify the pinout matches FS8205A (D 1,8; S1 2,3; G1 4; G2 5; S2 6,7) before soldering",
+    "SW1": "LCSC showed no stock at the last check; any Kailh MX hot-swap socket fits",
+    "BT1": "not stocked by LCSC; AliExpress Keystone-1042-compatible holders also fit",
+    "J6": "debug UART header, only needed if native USB is unusable",
+}
 
 # Nets that get a PWR_FLAG (power_in pins with no power_out driver).
 POWER_FLAGS = ("VBUS", "VBAT", "VSYS", "GND", "BAT_N", "DW_VCC")

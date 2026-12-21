@@ -173,7 +173,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17407"
+		(property "LCSC" "C149504"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1808,7 +1808,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17407"
+		(property "LCSC" "C149504"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3060,7 +3060,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17407"
+		(property "LCSC" "C149504"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8886,7 +8886,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17407"
+		(property "LCSC" "C149504"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -10370,7 +10370,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17407"
+		(property "LCSC" "C149504"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -10740,7 +10740,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17407"
+		(property "LCSC" "C149504"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -13437,7 +13437,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17407"
+		(property "LCSC" "C149504"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -15696,7 +15696,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "1x4 2.54 mm pin header"
+		(property "MPN" "KH-2.54PH180-1X4P-L11.5"
 			(at 0 0 90)
 			(layer "B.SilkS")
 			(hide yes)
@@ -15709,7 +15709,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "generic"
+		(property "Manufacturer" "Kinghelm"
 			(at 0 0 90)
 			(layer "B.SilkS")
 			(hide yes)
@@ -15722,7 +15722,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C2905435"
 			(at 0 0 90)
 			(layer "B.SilkS")
 			(hide yes)
@@ -16757,6 +16757,19 @@
 				(justify mirror)
 			)
 		)
+		(property "Supplier_PN" "36-1042P-ND"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8e1c48e4-cf8d-4690-a1c1-d872f9e856a2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "KiLib_Generator" "battery"
 			(at 0 0 90)
 			(layer "B.SilkS")
@@ -16848,7 +16861,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Supplier" "DigiKey 36-1042P-ND (or an AliExpress Keystone-1042-compatible holder)"
+		(property "Supplier" "DigiKey"
 			(at 0 0 90)
 			(layer "B.SilkS")
 			(hide yes)

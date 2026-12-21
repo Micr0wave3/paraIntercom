@@ -1,0 +1,16 @@
+Item,Qty_per_unit,Description,Required_features,Supplier,Search_terms_or_URL,Notes
+OLED module,1,0.96 in 128x64 I2C OLED display,"SSD1306, white, I2C, 4 pins in the order GND, VCC, SCL, SDA",AliExpress,0.96 inch OLED SSD1306 I2C white 4 pin,"check the pin order printed on the module matches GND, VCC, SCL, SDA"
+Rotary encoder,1,EC11 rotary encoder with push switch,"bare EC11 (not a KY-040 board), 20 detents, push switch, M7 x 0.75 bushing, 15 mm D shaft",AliExpress,EC11 rotary encoder 20 detent switch 15mm D shaft,"wired by cable: A, C (GND), B, switch, switch GND"
+I2S microphone breakout,1,I2S MEMS microphone module,"INMP441 or ICS-43434 I2S module, pins VDD/GND/SCK/WS/SD/LR",AliExpress,INMP441 I2S microphone module,tie L/R to GND (left channel)
+USB-C breakout,1,USB-C receptacle breakout board,"16-pin style, D+/D- broken out, 5.1 kΩ CC pull-downs on board",AliExpress,USB type C 16P breakout board 5.1k,many USB-C breakouts have no data pins: check D+/D- are brought out
+Speaker,1,40 mm round speaker,"40 mm, 4 Ω, 2–3 W, ≤ 22 mm deep",AliExpress,40mm speaker 4 ohm 3W,solder its leads to a 2-pin JST PH cable
+MX switch,1,MX-compatible mechanical key switch (the push-to-talk key),"any 3- or 5-pin MX-style switch; it plugs into the hot-swap socket",AliExpress,mechanical keyboard switch MX,e.g. Gateron / Kailh / Cherry MX
+Keycap,1,1u MX keycap,"1u, MX cross stem, neutral colour (black, grey or white)",AliExpress,1u keycap MX blank,
+18650 cell,1,18650 Li-ion cell,"flat-top, unprotected, genuine brand cell (e.g. Samsung 30Q, Molicel P28A) from a reputable seller",Reputable battery seller,Samsung INR18650-30Q or Molicel INR-18650-P28A,avoid unbranded cells with inflated capacity claims; protected cells are too long for the holder
+JST PH cable,4,"JST PH 2.0 mm pre-crimped cables, one each of 2, 4, 5 and 6 pins","PH 2.0 mm pitch, about 15 cm, single-ended (plug + free wires)",AliExpress,JST PH 2.0 cable single head 15cm,"2-pin speaker, 4-pin OLED, 5-pin encoder, 6-pin microphone"
+JST XH cable,1,JST XH 2.5 mm pre-crimped 4-pin cable,"XH 2.54 mm pitch, 4 pins, about 15 cm, single-ended",AliExpress,JST XH 2.54 cable 4 pin single head,"USB-C breakout to J1: VBUS, D-, D+, GND"
+M3 heat-set insert,8,M3 brass heat-set inserts,"M3, 4 mm long, 4.2 mm OD",AliExpress,M3 heat set insert 4x4.2,4 for the PCB bosses and 4 for the back cover (provisional until the case design fixes them)
+"M3 screw, 6 mm",4,M3 x 6 mm screws for the PCB,"M3 x 6, pan or button head",AliExpress,M3x6 button head screw,provisional until the case design fixes them
+"M3 screw, 8 mm",4,M3 x 8 mm screws for the back cover,"M3 x 8, countersunk or button head",AliExpress,M3x8 screw,provisional until the case design fixes them
+M2 self-tapping screw,4,M2 x 5 mm self-tapping screws for the OLED and microphone retainers,"M2 x 5, pan head",AliExpress,M2x5 self tapping screw,provisional until the case design fixes them
+Gasket foam,1,Adhesive foam sheet for the microphone gasket,"1–2 mm closed-cell EVA or neoprene, adhesive back; a 2 x 2 cm piece per unit",AliExpress,EVA foam sheet adhesive 2mm,

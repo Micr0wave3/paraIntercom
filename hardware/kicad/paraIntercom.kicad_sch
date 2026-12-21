@@ -9448,7 +9448,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17407"
+		(property "LCSC" "C149504"
 			(at 195.58 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -9785,7 +9785,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17407"
+		(property "LCSC" "C149504"
 			(at 137.16 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -10262,7 +10262,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17407"
+		(property "LCSC" "C149504"
 			(at 147.32 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -12090,7 +12090,7 @@
 				)
 			)
 		)
-		(property "MPN" "1x4 2.54 mm pin header"
+		(property "MPN" "KH-2.54PH180-1X4P-L11.5"
 			(at 535.94 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -12101,7 +12101,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "generic"
+		(property "Manufacturer" "Kinghelm"
 			(at 535.94 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -12112,7 +12112,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C2905435"
 			(at 535.94 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -13006,7 +13006,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17407"
+		(property "LCSC" "C149504"
 			(at 337.82 254 0)
 			(hide yes)
 			(show_name no)
@@ -14289,7 +14289,18 @@
 				)
 			)
 		)
-		(property "Supplier" "DigiKey 36-1042P-ND (or an AliExpress Keystone-1042-compatible holder)"
+		(property "Supplier" "DigiKey"
+			(at 236.22 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier_PN" "36-1042P-ND"
 			(at 236.22 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -14846,7 +14857,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17407"
+		(property "LCSC" "C149504"
 			(at 205.74 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -15309,7 +15320,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17407"
+		(property "LCSC" "C149504"
 			(at 60.96 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -15969,7 +15980,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17407"
+		(property "LCSC" "C149504"
 			(at 165.1 73.66 0)
 			(hide yes)
 			(show_name no)

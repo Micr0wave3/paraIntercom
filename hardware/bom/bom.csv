@@ -1,0 +1,48 @@
+Group,Refs,Qty_per_unit,Qty_6_units,Value,Description,Manufacturer,MPN,Supplier,Supplier_PN,Footprint,Notes
+PCB,U1,1,6,ESP32-S3-WROOM-1-N8,"ESP32-S3 Wi-Fi module, 8 MB flash, PCB antenna",Espressif Systems,ESP32-S3-WROOM-1-N8,LCSC,C2913198,RF_Module:ESP32-S3-WROOM-1,
+PCB,U2,1,6,TP4056,"Li-ion linear charger 4.2 V, ESOP-8",TOPPOWER (Nanjing Extension Microelectronics),TP4056-42-ESOP8,LCSC,C16581,Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm_ThermalVias,
+PCB,U3,1,6,DW01A,"Li-ion protection IC (over/under-voltage, over-current)",PUOLOP,DW01A,LCSC,C351410,Package_TO_SOT_SMD:SOT-23-6_Handsoldering,
+PCB,U4,1,6,8205A,"Dual N-MOSFET 20 V 6 A TSSOP-8, FS8205A-compatible (verify pinout)",HXY MOSFET,8205A,LCSC,C5148694,Package_SO:TSSOP-8_4.4x3mm_P0.65mm,"verify the pinout matches FS8205A (D 1,8; S1 2,3; G1 4; G2 5; S2 6,7) before soldering"
+PCB,U5,1,6,XC6220B331MR-G,"LDO 3.3 V 1 A, low quiescent current",Torex Semiconductor,XC6220B331MR-G,LCSC,C86534,Package_TO_SOT_SMD:SOT-23-5_HandSoldering,
+PCB,U6,1,6,USBLC6-2SC6,USB 2.0 ESD protection,STMicroelectronics,USBLC6-2SC6,LCSC,C7519,Package_TO_SOT_SMD:SOT-23-6_Handsoldering,
+PCB,U7,1,6,NS4168,"I2S class-D mono amplifier 2.5 W, ESOP-8",Nsiway,NS4168,LCSC,C910588,Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm_ThermalVias,
+PCB,Q1 Q2 Q3,3,18,AO3401A,P-MOSFET 30 V 4 A SOT-23,Alpha & Omega Semicon,AO3401A,LCSC,C15127,Package_TO_SOT_SMD:SOT-23_Handsoldering,
+PCB,D1,1,6,SS14,Schottky 40 V 1 A SMA — USB to VSYS,MDD (Microdiode Electronics),SS14,LCSC,C2480,Diode_SMD:D_SMA_Handsoldering,
+PCB,R1 R3 R4 R9 R13 R14 R15,7,42,100k,Resistor 100k 1% 0805,UNI-ROYAL,0805W8F1003T5E,LCSC,C149504,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+PCB,R2,1,6,2k,Resistor 2k 1% 0805 — charge current ≈ 600 mA,UNI-ROYAL,0805W8F2001T5E,LCSC,C17604,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+PCB,R5,1,6,100,Resistor 100 1% 0805 — DW01A supply filter,UNI-ROYAL,0805W8F1000T5E,LCSC,C17408,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+PCB,R6,1,6,1k,Resistor 1k 1% 0805 — DW01A current sense,UNI-ROYAL,0805W8F1001T5E,LCSC,C17513,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+PCB,R7 R8,2,12,1M,Resistor 1M 1% 0805 — battery sense divider,UNI-ROYAL,0805W8F1004T5E,LCSC,C17514,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+PCB,R10,1,6,150k,Resistor 150k 1% 0805 — USB sense divider,UNI-ROYAL,0805W8F1503T5E,LCSC,C17470,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+PCB,R11 R12 R18 R19 R20 R21,6,36,10k,Resistor 10k 1% 0805,UNI-ROYAL,0805W8F1002T5E,LCSC,C17414,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+PCB,R16 R17,2,12,4.7k,Resistor 4.7k 1% 0805,UNI-ROYAL,0805W8F4701T5E,LCSC,C17673,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,
+PCB,C1 C2 C6 C12,4,24,10u,Capacitor 10uF 25 V X5R 0805,Samsung Electro-Mechanics,CL21A106KAYNNNE,LCSC,C15850,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,
+PCB,C3 C5 C9 C10 C13,5,30,100n,Capacitor 100nF 50 V X7R 0805,YAGEO,CC0805KRX7R9BB104,LCSC,C49678,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,
+PCB,C4 C8,2,12,22u,Capacitor 22uF 25 V X5R 0805,Samsung Electro-Mechanics,CL21A226MAQNNNE,LCSC,C45783,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,
+PCB,C11 C14 C15,3,18,1u,Capacitor 1uF 50 V X7R 0805,Samsung Electro-Mechanics,CL21B105KBFNNNE,LCSC,C28323,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,
+PCB,C16 C17 C18 C19,4,24,10n,Capacitor 10nF 50 V X7R 0805,Samsung Electro-Mechanics,CL21B103KBANNNC,LCSC,C1710,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,
+PCB,J1,1,6,USB (XH-4),JST XH 4-pin right-angle header — cable to the USB-C breakout,JST,S4B-XH-A(LF)(SN),LCSC,C157925,Connector_JST:JST_XH_S4B-XH-A_1x04_P2.50mm_Horizontal,
+PCB,J2,1,6,OLED,JST PH 4-pin right-angle — SSD1306 OLED,JST,S4B-PH-K-S(LF)(SN),LCSC,C157926,Connector_JST:JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal,
+PCB,J3,1,6,ENCODER,JST PH 5-pin right-angle — EC11 encoder,JST,S5B-PH-K-S(LF)(SN),LCSC,C157923,Connector_JST:JST_PH_S5B-PH-K_1x05_P2.00mm_Horizontal,
+PCB,J4,1,6,MIC,JST PH 6-pin right-angle — I2S microphone breakout,JST,S6B-PH-K-S(LF)(SN),LCSC,C157920,Connector_JST:JST_PH_S6B-PH-K_1x06_P2.00mm_Horizontal,
+PCB,J5,1,6,SPEAKER,JST PH 2-pin right-angle — speaker,JST,S2B-PH-K-S(LF)(SN),LCSC,C173752,Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,
+PCB,J6,0,0,DEBUG UART,Debug UART header (not fitted),Kinghelm,KH-2.54PH180-1X4P-L11.5,LCSC,C2905435,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,"DNP (not fitted); debug UART header, only needed if native USB is unusable"
+PCB,SW1,1,6,TALK,MX hot-swap socket (fit any MX-style switch) — push to talk,Kailh,CPG151101S11,LCSC,C5184526,paraIntercom:SW_MX_Hotswap_Kailh_1.00u,LCSC showed no stock at the last check; any Kailh MX hot-swap socket fits
+PCB,SW2,1,6,BOOT,Tactile switch 6 × 6 mm THT — BOOT,ALPSALPINE,SKHHARA010,LCSC,C139758,Button_Switch_THT:SW_PUSH_6mm,
+PCB,SW3,1,6,RESET,Tactile switch 6 × 6 mm THT — RESET,ALPSALPINE,SKHHARA010,LCSC,C139758,Button_Switch_THT:SW_PUSH_6mm,
+PCB,BT1,1,6,18650,18650 SMT battery holder (cell not included),Keystone Electronics,1042P,DigiKey,36-1042P-ND,Battery:BatteryHolder_Keystone_1042_1x18650,not stocked by LCSC; AliExpress Keystone-1042-compatible holders also fit
+Off-board,,1,6,OLED module,0.96 in 128x64 I2C OLED display,,,AliExpress,0.96 inch OLED SSD1306 I2C white 4 pin,,"SSD1306, white, I2C, 4 pins in the order GND, VCC, SCL, SDA; check the pin order printed on the module matches GND, VCC, SCL, SDA"
+Off-board,,1,6,Rotary encoder,EC11 rotary encoder with push switch,,,AliExpress,EC11 rotary encoder 20 detent switch 15mm D shaft,,"bare EC11 (not a KY-040 board), 20 detents, push switch, M7 x 0.75 bushing, 15 mm D shaft; wired by cable: A, C (GND), B, switch, switch GND"
+Off-board,,1,6,I2S microphone breakout,I2S MEMS microphone module,,,AliExpress,INMP441 I2S microphone module,,"INMP441 or ICS-43434 I2S module, pins VDD/GND/SCK/WS/SD/LR; tie L/R to GND (left channel)"
+Off-board,,1,6,USB-C breakout,USB-C receptacle breakout board,,,AliExpress,USB type C 16P breakout board 5.1k,,"16-pin style, D+/D- broken out, 5.1 kΩ CC pull-downs on board; many USB-C breakouts have no data pins: check D+/D- are brought out"
+Off-board,,1,6,Speaker,40 mm round speaker,,,AliExpress,40mm speaker 4 ohm 3W,,"40 mm, 4 Ω, 2–3 W, ≤ 22 mm deep; solder its leads to a 2-pin JST PH cable"
+Off-board,,1,6,MX switch,MX-compatible mechanical key switch (the push-to-talk key),,,AliExpress,mechanical keyboard switch MX,,any 3- or 5-pin MX-style switch; it plugs into the hot-swap socket; e.g. Gateron / Kailh / Cherry MX
+Off-board,,1,6,Keycap,1u MX keycap,,,AliExpress,1u keycap MX blank,,"1u, MX cross stem, neutral colour (black, grey or white)"
+Off-board,,1,6,18650 cell,18650 Li-ion cell,,,Reputable battery seller,Samsung INR18650-30Q or Molicel INR-18650-P28A,,"flat-top, unprotected, genuine brand cell (e.g. Samsung 30Q, Molicel P28A) from a reputable seller; avoid unbranded cells with inflated capacity claims; protected cells are too long for the holder"
+Off-board,,4,24,JST PH cable,"JST PH 2.0 mm pre-crimped cables, one each of 2, 4, 5 and 6 pins",,,AliExpress,JST PH 2.0 cable single head 15cm,,"PH 2.0 mm pitch, about 15 cm, single-ended (plug + free wires); 2-pin speaker, 4-pin OLED, 5-pin encoder, 6-pin microphone"
+Off-board,,1,6,JST XH cable,JST XH 2.5 mm pre-crimped 4-pin cable,,,AliExpress,JST XH 2.54 cable 4 pin single head,,"XH 2.54 mm pitch, 4 pins, about 15 cm, single-ended; USB-C breakout to J1: VBUS, D-, D+, GND"
+Off-board,,8,48,M3 heat-set insert,M3 brass heat-set inserts,,,AliExpress,M3 heat set insert 4x4.2,,"M3, 4 mm long, 4.2 mm OD; 4 for the PCB bosses and 4 for the back cover (provisional until the case design fixes them)"
+Off-board,,4,24,"M3 screw, 6 mm",M3 x 6 mm screws for the PCB,,,AliExpress,M3x6 button head screw,,"M3 x 6, pan or button head; provisional until the case design fixes them"
+Off-board,,4,24,"M3 screw, 8 mm",M3 x 8 mm screws for the back cover,,,AliExpress,M3x8 screw,,"M3 x 8, countersunk or button head; provisional until the case design fixes them"
+Off-board,,4,24,M2 self-tapping screw,M2 x 5 mm self-tapping screws for the OLED and microphone retainers,,,AliExpress,M2x5 self tapping screw,,"M2 x 5, pan head; provisional until the case design fixes them"
+Off-board,,1,6,Gasket foam,Adhesive foam sheet for the microphone gasket,,,AliExpress,EVA foam sheet adhesive 2mm,,"1–2 mm closed-cell EVA or neoprene, adhesive back; a 2 x 2 cm piece per unit"

@@ -1,0 +1,149 @@
+"""Build the bill of materials.
+
+    python hardware/tools/make_bom.py
+
+Reads the schematic through `kicad-cli sch export bom` (one line per symbol)
+and hardware/bom/offboard.csv, and writes hardware/bom/bom.csv and bom.md.
+On-board parts are grouped by identical part (value, footprint, MPN,
+supplier part). Not-fitted (DNP) parts keep their row with quantity 0;
+footprint-only items excluded from the BOM (test pads) are left out.
+"""
+import csv
+import io
+import os
+import subprocess
+import sys
+import tempfile
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
+sys.path.insert(0, HERE)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+import circuit  # noqa: E402
+from check_env import find_tools  # noqa: E402
+
+SCH = os.path.join(ROOT, "hardware", "kicad", "paraIntercom.kicad_sch")
+BOM_DIR = os.path.join(ROOT, "hardware", "bom")
+UNITS = 6
+COLUMNS = ["Group", "Refs", "Qty_per_unit", "Qty_6_units", "Value", "Description",
+           "Manufacturer", "MPN", "Supplier", "Supplier_PN", "Footprint", "Notes"]
+FIELDS = ["Reference", "Value", "Footprint", "Description", "Manufacturer", "MPN", "LCSC",
+          "Supplier", "Supplier_PN", "${DNP}", "${EXCLUDE_FROM_BOM}"]
+PCB_ORDER = "10 × PCB, 2 layers, 1.6 mm, HASL, any colour; black recommended"
+REF_ORDER = ("U", "Q", "D", "R", "C", "J", "SW", "BT")
+
+
+def schematic_lines():
+    labels = [f.strip("${}") for f in FIELDS]
+    with tempfile.TemporaryDirectory() as tmp:
+        out = os.path.join(tmp, "bom.csv")
+        subprocess.run([find_tools()["kicad_cli"], "sch", "export", "bom", "-o", out,
+                        "--fields", ",".join(FIELDS), "--labels", ",".join(labels),
+                        "--group-by", "", "--ref-range-delimiter", "", SCH],
+                       check=True, capture_output=True, text=True)
+        with open(out, encoding="utf-8") as f:
+            return list(csv.DictReader(io.StringIO(f.read())))
+
+
+def ref_key(ref):
+    prefix = ref.rstrip("0123456789")
+    order = REF_ORDER.index(prefix) if prefix in REF_ORDER else len(REF_ORDER)
+    return order, prefix, int(ref[len(prefix):] or 0)
+
+
+def pcb_rows(lines):
+    groups = {}
+    for line in lines:
+        if line["EXCLUDE_FROM_BOM"].strip():
+            continue
+        dnp = bool(line["DNP"].strip())
+        key = (line["Value"], line["Footprint"], line["MPN"], line["Manufacturer"],
+               line["LCSC"], line["Supplier"], line["Supplier_PN"], dnp)
+        groups.setdefault(key, []).append(line)
+    rows = []
+    for (value, footprint, mpn, maker, lcsc, supplier, supplier_pn, dnp), members in groups.items():
+        refs = sorted((m["Reference"] for m in members), key=ref_key)
+        descriptions = {m["Description"] for m in members}
+        description = descriptions.pop() if len(descriptions) == 1 else \
+            members[0]["Description"].split(" — ")[0]
+        notes = [circuit.BOM_NOTES[r] for r in refs if r in circuit.BOM_NOTES]
+        if dnp:
+            notes.insert(0, "DNP (not fitted)")
+        qty = 0 if dnp else len(refs)
+        rows.append({
+            "Group": "PCB", "Refs": " ".join(refs), "Qty_per_unit": qty, "Qty_6_units": UNITS * qty,
+            "Value": value, "Description": description, "Manufacturer": maker, "MPN": mpn,
+            "Supplier": supplier or "LCSC", "Supplier_PN": supplier_pn if supplier else lcsc,
+            "Footprint": footprint, "Notes": "; ".join(notes),
+        })
+    rows.sort(key=lambda r: ref_key(r["Refs"].split()[0]))
+    return rows
+
+
+def offboard_rows():
+    with open(os.path.join(BOM_DIR, "offboard.csv"), encoding="utf-8", newline="") as f:
+        items = list(csv.DictReader(f))
+    rows = []
+    for item in items:
+        qty = int(item["Qty_per_unit"])
+        notes = "; ".join(n for n in (item["Required_features"], item["Notes"]) if n)
+        rows.append({
+            "Group": "Off-board", "Refs": "", "Qty_per_unit": qty, "Qty_6_units": UNITS * qty,
+            "Value": item["Item"], "Description": item["Description"], "Manufacturer": "",
+            "MPN": "", "Supplier": item["Supplier"], "Supplier_PN": item["Search_terms_or_URL"],
+            "Footprint": "", "Notes": notes,
+        })
+    return rows
+
+
+def md_cell(value):
+    return str(value).replace("|", "\\|")
+
+
+def md_table(rows, columns):
+    out = ["| " + " | ".join(columns) + " |", "|" + "---|" * len(columns)]
+    for row in rows:
+        out.append("| " + " | ".join(md_cell(row[c]) for c in columns) + " |")
+    return out
+
+
+def write(rows):
+    with open(os.path.join(BOM_DIR, "bom.csv"), "w", encoding="utf-8", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=COLUMNS, lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+    pcb = [r for r in rows if r["Group"] == "PCB"]
+    off = [r for r in rows if r["Group"] == "Off-board"]
+    lines = [
+        "# paraIntercom bill of materials",
+        "",
+        "Generated by `hardware/tools/make_bom.py` from the schematic and `offboard.csv`;",
+        "edit those, not this file. Quantities are per unit and for the set of %d units." % UNITS,
+        "",
+        "## Circuit board",
+        "",
+        "Order: **%s** (Gerbers: `hardware/fab/paraIntercom-gerbers.zip`)." % PCB_ORDER,
+        "",
+        "## On-board parts (LCSC unless noted)",
+        "",
+    ]
+    lines += md_table(pcb, ["Refs", "Qty_per_unit", "Qty_6_units", "Value", "Description",
+                            "Manufacturer", "MPN", "Supplier", "Supplier_PN", "Notes"])
+    lines += ["", "## Off-board parts", "",
+              "Modules, cables and fasteners. Buy by the required features, not by the",
+              "listing title; the search terms are a starting point.", ""]
+    lines += md_table(off, ["Value", "Qty_per_unit", "Qty_6_units", "Description", "Supplier",
+                            "Supplier_PN", "Notes"])
+    with open(os.path.join(BOM_DIR, "bom.md"), "w", encoding="utf-8", newline="\n") as f:
+        f.write("\n".join(lines) + "\n")
+
+
+def main():
+    rows = pcb_rows(schematic_lines()) + offboard_rows()
+    write(rows)
+    print("wrote hardware/bom/bom.csv and bom.md:", len(rows), "lines")
+
+
+if __name__ == "__main__":
+    main()

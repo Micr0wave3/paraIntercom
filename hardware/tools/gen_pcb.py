@@ -117,6 +117,65 @@ def enlarge_small_vias(fp):
             pad.SetSize(pcbnew.F_Cu, pcbnew.VECTOR2I(MM(size), MM(size)))
 
 
+KEEP_FIELDS = ("Reference", "Value", "Footprint", "Datasheet", "Description")
+
+
+def set_fields(fp, c):
+    """Copy the schematic's fields and attributes onto a footprint: extra
+    fields the schematic no longer has are removed, all but Reference and
+    Value hidden."""
+    for name, value in c["fields"].items():
+        if name != "Footprint":
+            fp.SetField(name, value)
+    for field in list(fp.GetFields()):
+        name = field.GetName()
+        if name not in KEEP_FIELDS and name not in c["fields"]:
+            fp.Remove(field)
+        elif name not in ("Reference", "Value"):
+            field.SetVisible(False)
+    fp.SetDNP(c["dnp"])
+    fp.SetExcludedFromBOM(not c["in_bom"])
+
+
+def sync_fields():
+    """Update an existing (routed) board's footprint fields from the
+    schematic without touching placement or copper. pcbnew cannot edit the
+    fields of a loaded board (its field accessors come back untyped), so the
+    property nodes are edited in the file and pcbnew then re-saves it."""
+    import copy
+    import uuid
+
+    comps, _ = read_netlist()
+    by_ref = {c["ref"]: c for c in comps}
+    schematic_names = set().union(*(c["fields"] for c in comps))
+    with open(PCB, encoding="utf-8") as f:
+        tree = sexpr.parse(f.read())
+    for fp in sexpr.find_all(tree, "footprint"):
+        props = sexpr.find_all(fp, "property")
+        ref = next(p[2] for p in props if p[1] == "Reference")
+        if ref not in by_ref:
+            continue                               # mounting holes
+        wanted = {k: v for k, v in by_ref[ref]["fields"].items() if k != "Footprint"}
+        template = next(p for p in props if p[1] == "Datasheet")
+        for prop in props:
+            name = prop[1]
+            if name in wanted:
+                prop[2] = sexpr.QStr(wanted.pop(name))
+            elif name in schematic_names and name not in KEEP_FIELDS:
+                fp.remove(prop)                    # dropped from this symbol
+        for name, value in wanted.items():
+            prop = copy.deepcopy(template)
+            prop[1], prop[2] = sexpr.QStr(name), sexpr.QStr(value)
+            for node in sexpr.find_all(prop, "uuid"):
+                node[1] = sexpr.QStr(str(uuid.uuid4()))
+            fp.insert(fp.index(template) + 1, prop)
+    with open(PCB, "w", encoding="utf-8", newline="\n") as f:
+        f.write(sexpr.dumps(tree) + "\n")
+    board = pcbnew.LoadBoard(PCB)                  # normalise the formatting
+    pcbnew.SaveBoard(PCB, board)
+    print("synced fields of", len(comps), "parts into", os.path.relpath(PCB, ROOT))
+
+
 def add_parts(board, comps):
     sides = {p.ref: p.side for p in circuit.PARTS}
     fps = {}
@@ -133,15 +192,7 @@ def add_parts(board, comps):
         fp.SetPath(pcbnew.KIID_PATH(c["path"]))
         fp.SetSheetname(c["sheetname"])
         fp.SetSheetfile(c["sheetfile"])
-        for name, value in c["fields"].items():
-            if name == "Footprint":
-                continue
-            fp.SetField(name, value)
-        for field in fp.GetFields():
-            if field.GetName() not in ("Reference", "Value"):
-                field.SetVisible(False)
-        fp.SetDNP(c["dnp"])
-        fp.SetExcludedFromBOM(not c["in_bom"])
+        set_fields(fp, c)
         enlarge_small_vias(fp)
         board.Add(fp)                  # Flip() needs the board (layer stack)
         place(fp, x, y, rot, side)
@@ -388,4 +439,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if sys.argv[1:] == ["--fields-only"]:
+        sync_fields()
+    else:
+        main()
