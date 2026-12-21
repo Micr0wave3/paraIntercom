@@ -60,7 +60,7 @@ USB_Z = 16;            // opening centre depth
 // before printing and override these (or pass -D NAME=value to OpenSCAD).
 OLED_MOD = [27.3, 27.8];       // 0.96" SSD1306 module board, W x H
 OLED_AA = [21.74, 10.86];      // active area = window size
-OLED_AA_OFF = [0, -2.5];       // active-area centre minus module centre, as
+OLED_AA_OFF = [0, 2.5];        // active-area centre minus module centre, as
                                // mounted (pin header at the bottom, cable
                                // down to the PCB); measure your module
 OLED_GLASS_T = 1.6;            // glass + panel thickness above the board
@@ -71,6 +71,53 @@ ENC_BODY = 12.4;               // EC11 body (square)
 ENC_SHAFT = 15;                // shaft length above the bushing seat
 ENC_BUSHING = 7;               // M7 x 0.75 bushing
 SPK_FLANGE = 2.5;              // speaker frame flange thickness
+
+// ---- construction (Task 8 design) ---------------------------------------------
+SHELL_D = 32;          // front shell depth; the back cover closes Z 32-40
+BAND_T = 1.5;          // nameplate band thickness = depth of its recess
+RIB_W = 2;             // left-edge ribs: width, pitch, span, height proud
+RIB_PITCH = 10;
+RIB_Y = [49, 155];
+RIB_H = 1;
+GRILLE_RINGS = [8.75, 13.125, 17.5, 21.875];  // slot-ring radii (mockup)
+GRILLE_SLOT_W = 2;
+GRILLE_SLOT_L = [4.375, 5, 5.625, 6.25];       // slot arc length per ring
+GRILLE_BRIDGE = 1.875;
+BEZEL_T = 2;           // bezel ring: thickness, depth of its recess
+BEZEL_RECESS = 1;
+LENS_T = 1.2;          // lens disc, flush in a pocket in the grille hub
+KNOB_GAP = 0.6;        // radial and axial clearance around the knob
+KNOB_SKIN = 1.2;       // solid knob top in front of the shaft tip
+KNOB_HUB_D = 11;       // hub behind the disc (more grip on the shaft)
+KNOB_HUB_Z = 10;
+NAME_C = [35, 35.3];   // "paraIntercom" engraving on the band
+NAME_SIZE = 3.2;
+NAME_DEPTH = 0.4;
+KEY_WALL = 1.6;        // walls around the keycap opening down to the plate
+BOSS_D = 7;            // PCB and back-cover boss diameters (M3 inserts)
+COVER_BOSS_D = 7.5;
+COVER_BOSS_L = 10;     // back-cover boss length from the rim (plus gusset)
+INSERT_D = 4.0;        // hole for an M3 x 4 x 4.2 heat-set insert
+INSERT_DEPTH = 6;
+COVER_BOSSES = [[5.5, 45], [94.5, 45], [33, 159.5], [94.5, 140]];
+PILOT_D = 1.6;         // M2 self-tapping screw pilot hole
+M2_CLEAR_D = 2.4;
+M2_HEAD_D = 4;
+CLAMP_ID = 36;         // speaker clamp ring (overlaps the flange r 18-20)
+CLAMP_OD = 41.5;       // stays inside r 20.75: J2/J4/J5 (4.8 tall) are near
+CLAMP_T = 1.5;
+CLAMP_R = 24;          // clamp screw radius around the eye centre
+CLAMP_ANGLES = [90, 180, 270];   // away from J2 (225), J4 (323), J5 (24)
+MIC_GASKET = 1.5;      // compressed gasket between face and mic board
+MIC_BOARD_T = 1.0;
+MIC_SCREW_R = 8.3;     // screw-head clamps either side of the mic board
+OLED_HOLES = [23.3, 23.8];   // OLED module mounting-hole spacing
+OLED_BOARD_T = 1.1;
+ENC_SHAFT_D = 6;       // EC11 D shaft and its flat
+ENC_FLAT = 4.5;
+ENC_NUT_AF = 9.5;      // M7 nut across flats
+ENC_BUSH_L = 5;        // threaded bushing length
+ENC_FLOOR_T = 2;       // encoder mounting floor
 
 // ---- printing ----------------------------------------------------------------
 FIT = 0.3;             // clearance added to every mating fit
