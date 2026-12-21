@@ -267,17 +267,20 @@ static void spk_task(void *arg)
     for (;;) {
         ulTaskNotifyTake(pdTRUE, portMAX_DELAY);
         for (;;) {
+            if (chime_pending) {           /* before any audio: frames wait in the buffer */
+                chime_pending = false;
+                lock();
+                int v = ui.volume;
+                unlock();
+                audio_chime(v);
+                continue;
+            }
             lock();
             int vol = ui.volume;
             /* after the call, drain what is buffered; an unprimed remainder is dropped */
             bool live = cf.receiving || (jb.playing && jb.count > 0);
             bool got = live && jb_pop(&jb, frame);
             unlock();
-            if (chime_pending) {
-                chime_pending = false;
-                audio_chime(vol);
-                continue;
-            }
             if (!live)
                 break;
             if (got)
