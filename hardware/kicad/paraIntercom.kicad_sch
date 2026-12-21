@@ -8962,28 +8962,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "cap capacitor"
-			(at 81.28 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 81.28 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "CC0805KRX7R9BB104"
 			(at 81.28 246.38 0)
 			(hide yes)
@@ -9024,7 +9002,7 @@
 			(uuid "57544a46-f34a-5ca9-aa4a-c982d76ba9cc")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "C13")
 					(unit 1)
@@ -9098,28 +9076,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "cap capacitor"
-			(at 302.26 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 302.26 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "CC0805KRX7R9BB104"
 			(at 302.26 38.1 0)
 			(hide yes)
@@ -9160,7 +9116,7 @@
 			(uuid "1917d2d9-f805-58e7-953a-8a85f071efdd")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "C3")
 					(unit 1)
@@ -9232,28 +9188,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "connector"
-			(at 180.34 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Connector*:*_1x??_*"
-			(at 180.34 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "S6B-PH-K-S(LF)(SN)"
 			(at 180.34 243.84 0)
 			(hide yes)
@@ -9306,7 +9240,7 @@
 			(uuid "4790cef0-3a7e-5bce-8d61-e27bf8eb89bd")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "J4")
 					(unit 1)
@@ -9380,28 +9314,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "cap capacitor"
-			(at 477.52 248.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 477.52 248.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "CL21B103KBANNNC"
 			(at 477.52 248.92 0)
 			(hide yes)
@@ -9442,7 +9354,7 @@
 			(uuid "cbf40d74-78f3-526b-926b-ac8688b45b92")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "C18")
 					(unit 1)
@@ -9514,28 +9426,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "R res resistor"
-			(at 195.58 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "R_*"
-			(at 195.58 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "0805W8F1003T5E"
 			(at 195.58 38.1 0)
 			(hide yes)
@@ -9576,7 +9466,7 @@
 			(uuid "64c3d407-e36d-5848-b636-b45c44001c00")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "R3")
 					(unit 1)
@@ -9648,28 +9538,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "R res resistor"
-			(at 520.7 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "R_*"
-			(at 520.7 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "0805W8F1002T5E"
 			(at 520.7 251.46 0)
 			(hide yes)
@@ -9710,7 +9578,7 @@
 			(uuid "a51bc0fb-c636-50f6-abb1-bbb99655a740")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "R21")
 					(unit 1)
@@ -9783,17 +9651,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "switch normally-open pushbutton push-button"
-			(at 502.92 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "SKHHARA010"
 			(at 502.92 27.94 0)
 			(hide yes)
@@ -9834,7 +9691,7 @@
 			(uuid "fcacfab6-5596-5a72-baf8-eb9d03cf77fd")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "SW3")
 					(unit 1)
@@ -9906,28 +9763,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "R res resistor"
-			(at 137.16 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "R_*"
-			(at 137.16 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "0805W8F1003T5E"
 			(at 137.16 35.56 0)
 			(hide yes)
@@ -9968,7 +9803,7 @@
 			(uuid "f96c1364-10ca-538f-a880-44353933f050")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "R1")
 					(unit 1)
@@ -10040,28 +9875,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "connector"
-			(at 393.7 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Connector*:*_1x??_*"
-			(at 393.7 241.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "S4B-PH-K-S(LF)(SN)"
 			(at 393.7 241.3 0)
 			(hide yes)
@@ -10108,7 +9921,7 @@
 			(uuid "25829e22-f313-56cd-9987-59fdab89bf9e")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "J2")
 					(unit 1)
@@ -10182,28 +9995,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "cap capacitor"
-			(at 154.94 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 154.94 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "CC0805KRX7R9BB104"
 			(at 154.94 81.28 0)
 			(hide yes)
@@ -10244,7 +10035,7 @@
 			(uuid "b0a7622f-f7d0-5bf7-bf17-a4161d52b15e")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "C10")
 					(unit 1)
@@ -10377,7 +10168,7 @@
 			(uuid "772311ce-29ac-5474-bd97-f60cf2602c1b")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "U7")
 					(unit 1)
@@ -10449,28 +10240,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "R res resistor"
-			(at 147.32 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "R_*"
-			(at 147.32 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "0805W8F1003T5E"
 			(at 147.32 251.46 0)
 			(hide yes)
@@ -10511,7 +10280,7 @@
 			(uuid "16dc0df1-a3fe-562d-9368-adfcf03eabe5")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "R14")
 					(unit 1)
@@ -10583,28 +10352,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "connector"
-			(at 416.56 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Connector*:*_1x??_*"
-			(at 416.56 243.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "S5B-PH-K-S(LF)(SN)"
 			(at 416.56 243.84 0)
 			(hide yes)
@@ -10654,7 +10401,7 @@
 			(uuid "f184b06d-6d2f-5dad-a35d-3bcb969e5c6f")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "J3")
 					(unit 1)
@@ -10726,28 +10473,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "test point tp"
-			(at 185.42 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Pin* Test*"
-			(at 185.42 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "TestPoint_Pad_D1.5mm"
 			(at 185.42 71.12 0)
 			(hide yes)
@@ -10785,7 +10510,7 @@
 			(uuid "e49b5a64-53f8-5ba3-8abe-faffd18c34b6")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "TP1")
 					(unit 1)
@@ -10859,28 +10584,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "cap capacitor"
-			(at 215.9 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 215.9 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "CL21A106KAYNNNE"
 			(at 215.9 35.56 0)
 			(hide yes)
@@ -10921,7 +10624,7 @@
 			(uuid "fcceb3f1-0b2d-5eb9-b6bc-11a36b1fe830")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "C1")
 					(unit 1)
@@ -10994,17 +10697,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "switch normally-open pushbutton push-button"
-			(at 474.98 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "SKHHARA010"
 			(at 474.98 27.94 0)
 			(hide yes)
@@ -11045,7 +10737,7 @@
 			(uuid "f17d3d5b-21c9-5d14-99e8-341839523820")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "SW2")
 					(unit 1)
@@ -11117,28 +10809,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "connector"
-			(at 33.02 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Connector*:*_1x??_*"
-			(at 33.02 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "S4B-XH-A(LF)(SN)"
 			(at 33.02 30.48 0)
 			(hide yes)
@@ -11185,7 +10855,7 @@
 			(uuid "e0c4240f-c7a3-58db-b7c8-99de62a129ac")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "J1")
 					(unit 1)
@@ -11257,28 +10927,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "R res resistor"
-			(at 434.34 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "R_*"
-			(at 434.34 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "0805W8F1002T5E"
 			(at 434.34 35.56 0)
 			(hide yes)
@@ -11319,7 +10967,7 @@
 			(uuid "b32f11d6-54be-52f3-81dc-b5792d42bcfc")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "R11")
 					(unit 1)
@@ -11391,28 +11039,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "R res resistor"
-			(at 185.42 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "R_*"
-			(at 185.42 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "0805W8F2001T5E"
 			(at 185.42 35.56 0)
 			(hide yes)
@@ -11453,7 +11079,7 @@
 			(uuid "2e32ca5c-856f-5674-8f81-93168e900f53")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "R2")
 					(unit 1)
@@ -11525,28 +11151,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "connector"
-			(at 104.14 238.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Connector*:*_1x??_*"
-			(at 104.14 238.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "S2B-PH-K-S(LF)(SN)"
 			(at 104.14 238.76 0)
 			(hide yes)
@@ -11587,7 +11191,7 @@
 			(uuid "6c57acef-6f28-5a76-a0ec-9fdfb73fd96d")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "J5")
 					(unit 1)
@@ -11659,28 +11263,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "R res resistor"
-			(at 454.66 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "R_*"
-			(at 454.66 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "0805W8F1002T5E"
 			(at 454.66 35.56 0)
 			(hide yes)
@@ -11721,7 +11303,7 @@
 			(uuid "29bd79b0-f7de-5abd-823e-75b290f797ea")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "R12")
 					(unit 1)
@@ -11793,28 +11375,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "R res resistor"
-			(at 436.88 248.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "R_*"
-			(at 436.88 248.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "0805W8F1002T5E"
 			(at 436.88 248.92 0)
 			(hide yes)
@@ -11855,7 +11415,7 @@
 			(uuid "aebee2ed-b0c7-5747-b5bc-77a8cdb466bd")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "R19")
 					(unit 1)
@@ -11927,28 +11487,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "R res resistor"
-			(at 368.3 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "R_*"
-			(at 368.3 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "0805W8F4701T5E"
 			(at 368.3 251.46 0)
 			(hide yes)
@@ -11989,7 +11527,7 @@
 			(uuid "21070b54-3ad2-5a7c-ae64-6e6c79ab9b81")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "R17")
 					(unit 1)
@@ -12061,28 +11599,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "test point tp"
-			(at 215.9 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Pin* Test*"
-			(at 215.9 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "TestPoint_Pad_D1.5mm"
 			(at 215.9 71.12 0)
 			(hide yes)
@@ -12120,7 +11636,7 @@
 			(uuid "c9666e6e-d9dd-507d-a939-0c825741dd73")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "TP4")
 					(unit 1)
@@ -12194,28 +11710,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "cap capacitor"
-			(at 124.46 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 124.46 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "CL21A106KAYNNNE"
 			(at 124.46 73.66 0)
 			(hide yes)
@@ -12256,7 +11750,7 @@
 			(uuid "1004fa73-c183-5120-a2a7-cc0ceff1c8cf")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "C6")
 					(unit 1)
@@ -12329,22 +11823,11 @@
 				)
 			)
 		)
-		(property "ki_keywords" "flag power"
-			(at 281.94 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "26b6b735-264b-5fd1-b5b3-d5ca56acc43e")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "#FLG04")
 					(unit 1)
@@ -12417,22 +11900,11 @@
 				)
 			)
 		)
-		(property "ki_keywords" "flag power"
-			(at 251.46 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "fc2786fd-11e7-549f-a475-3d6189507f1b")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "#FLG02")
 					(unit 1)
@@ -12506,28 +11978,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "cap capacitor"
-			(at 347.98 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 347.98 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "CL21B105KBFNNNE"
 			(at 347.98 251.46 0)
 			(hide yes)
@@ -12568,7 +12018,7 @@
 			(uuid "4d777dbc-6881-55a1-9ad1-93aa7612bea5")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "C15")
 					(unit 1)
@@ -12640,28 +12090,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "connector"
-			(at 535.94 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Connector*:*_1x??_*"
-			(at 535.94 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "1x4 2.54 mm pin header"
 			(at 535.94 30.48 0)
 			(hide yes)
@@ -12719,7 +12147,7 @@
 			(uuid "51d65e7c-bccb-5328-b24b-7fd0de3dd5e2")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "J6")
 					(unit 1)
@@ -12781,28 +12209,6 @@
 			)
 		)
 		(property "Description" "ESP32-S3 Wi-Fi module, 8 MB flash, PCB antenna"
-			(at 378.46 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "RF Radio BT ESP ESP32-S3 Espressif onboard PCB antenna"
-			(at 378.46 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "ESP32?S3?WROOM?1*"
 			(at 378.46 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -12970,7 +12376,7 @@
 			(uuid "69badc66-d26f-5484-8161-8c70b57b3809")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "U1")
 					(unit 1)
@@ -13043,17 +12449,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "switch normally-open pushbutton push-button"
-			(at 502.92 238.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "CPG151101S11"
 			(at 502.92 238.76 0)
 			(hide yes)
@@ -13094,7 +12489,7 @@
 			(uuid "7e8d5319-1fe3-57af-ba3b-fa02399307c6")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "SW1")
 					(unit 1)
@@ -13167,22 +12562,11 @@
 				)
 			)
 		)
-		(property "ki_keywords" "flag power"
-			(at 312.42 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "85db473d-b922-5b23-8938-9e1cb426d9e8")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "#FLG06")
 					(unit 1)
@@ -13254,28 +12638,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "R res resistor"
-			(at 312.42 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "R_*"
-			(at 312.42 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "0805W8F1001T5E"
 			(at 312.42 38.1 0)
 			(hide yes)
@@ -13316,7 +12678,7 @@
 			(uuid "2bed7e56-9543-5331-ae24-2f3a523bf08f")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "R6")
 					(unit 1)
@@ -13390,28 +12752,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "cap capacitor"
-			(at 414.02 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 414.02 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "CL21A226MAQNNNE"
 			(at 414.02 35.56 0)
 			(hide yes)
@@ -13452,7 +12792,7 @@
 			(uuid "03e7765b-b1dc-567a-a9a3-0a07bd3a44d5")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "C8")
 					(unit 1)
@@ -13529,28 +12869,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "P-Channel MOSFET"
-			(at 322.58 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "SOT?23*"
-			(at 322.58 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "AO3401A"
 			(at 322.58 251.46 0)
 			(hide yes)
@@ -13594,7 +12912,7 @@
 			(uuid "5dcbc2cf-cfc9-547f-be71-5f41b9e7409b")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "Q3")
 					(unit 1)
@@ -13666,28 +12984,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "R res resistor"
-			(at 337.82 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "R_*"
-			(at 337.82 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "0805W8F1003T5E"
 			(at 337.82 254 0)
 			(hide yes)
@@ -13728,7 +13024,7 @@
 			(uuid "671d84cc-62f0-5174-8a1c-c868649fa0a8")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "R15")
 					(unit 1)
@@ -13802,28 +13098,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "cap capacitor"
-			(at 157.48 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 157.48 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "CL21B105KBFNNNE"
 			(at 157.48 251.46 0)
 			(hide yes)
@@ -13864,7 +13138,7 @@
 			(uuid "b3d77e24-88a9-5ee7-ad5e-eca74fb40fd1")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "C14")
 					(unit 1)
@@ -13938,28 +13212,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "cap capacitor"
-			(at 424.18 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 424.18 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "CC0805KRX7R9BB104"
 			(at 424.18 35.56 0)
 			(hide yes)
@@ -14000,7 +13252,7 @@
 			(uuid "e10eb791-6af3-52ed-a5e4-8ca78a9fa445")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "C9")
 					(unit 1)
@@ -14072,28 +13324,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "test point tp"
-			(at 205.74 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Pin* Test*"
-			(at 205.74 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "TestPoint_Pad_D1.5mm"
 			(at 205.74 71.12 0)
 			(hide yes)
@@ -14131,7 +13361,7 @@
 			(uuid "07114444-12d1-586d-9646-5e0119d5e6a6")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "TP3")
 					(unit 1)
@@ -14203,28 +13433,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "LDO Voltage Regulator 1A"
-			(at 78.74 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "SOT?23*"
-			(at 78.74 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "XC6220B331MR-G"
 			(at 78.74 71.12 0)
 			(hide yes)
@@ -14274,7 +13482,7 @@
 			(uuid "cea78885-c476-52b7-b7f7-5f084a4dd924")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "U5")
 					(unit 1)
@@ -14347,22 +13555,11 @@
 				)
 			)
 		)
-		(property "ki_keywords" "flag power"
-			(at 297.18 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "9f2faa8b-eba9-5493-a0e5-2af02ebb2e4e")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "#FLG05")
 					(unit 1)
@@ -14434,28 +13631,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "R res resistor"
-			(at 134.62 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "R_*"
-			(at 134.62 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "0805W8F1004T5E"
 			(at 134.62 73.66 0)
 			(hide yes)
@@ -14496,7 +13671,7 @@
 			(uuid "16468434-b249-5e35-9b0b-22baf5736cf8")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "R7")
 					(unit 1)
@@ -14535,7 +13710,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6_HandSoldering"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6_Handsoldering"
 			(at 266.7 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -14559,28 +13734,6 @@
 		)
 		(property "Description" "Li-ion protection IC (over/under-voltage, over-current)"
 			(at 266.954 28.956 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "battery protection li-ion lipo overcurrent overdischarge overcharge"
-			(at 266.7 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "SOT?23*"
-			(at 266.7 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14642,7 +13795,7 @@
 			(uuid "8c2fef1e-2931-5e4e-9ac9-8290fb072166")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "U3")
 					(unit 1)
@@ -14716,28 +13869,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "cap capacitor"
-			(at 457.2 248.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 457.2 248.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "CL21B103KBANNNC"
 			(at 457.2 248.92 0)
 			(hide yes)
@@ -14778,7 +13909,7 @@
 			(uuid "edb9af49-a055-597c-a7e1-072945c51687")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "C16")
 					(unit 1)
@@ -14855,28 +13986,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "P-Channel MOSFET"
-			(at 132.08 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "SOT?23*"
-			(at 132.08 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "AO3401A"
 			(at 132.08 251.46 0)
 			(hide yes)
@@ -14920,7 +14029,7 @@
 			(uuid "9eadb947-a04b-5da2-ab73-cdc6820781ba")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "Q2")
 					(unit 1)
@@ -14997,28 +14106,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "P-Channel MOSFET"
-			(at 121.92 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "SOT?23*"
-			(at 121.92 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "AO3401A"
 			(at 121.92 38.1 0)
 			(hide yes)
@@ -15062,7 +14149,7 @@
 			(uuid "4699a7ec-17d9-577b-a531-2e1931a8bfcd")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "Q1")
 					(unit 1)
@@ -15169,17 +14256,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "battery cell"
-			(at 236.22 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "1042P"
 			(at 236.22 38.1 0)
 			(hide yes)
@@ -15231,7 +14307,7 @@
 			(uuid "b1db5014-9069-5c7d-b596-7e8ea948c849")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "BT1")
 					(unit 1)
@@ -15303,28 +14379,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "R res resistor"
-			(at 358.14 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "R_*"
-			(at 358.14 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "0805W8F4701T5E"
 			(at 358.14 251.46 0)
 			(hide yes)
@@ -15365,7 +14419,7 @@
 			(uuid "a2cda856-0c60-5485-8e72-2e3cfe2d048a")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "R16")
 					(unit 1)
@@ -15437,28 +14491,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "R res resistor"
-			(at 144.78 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "R_*"
-			(at 144.78 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "0805W8F1004T5E"
 			(at 144.78 81.28 0)
 			(hide yes)
@@ -15499,7 +14531,7 @@
 			(uuid "62da428b-ff08-5c1d-a3e3-3aeebbde34ae")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "R8")
 					(unit 1)
@@ -15571,28 +14603,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "R res resistor"
-			(at 175.26 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "R_*"
-			(at 175.26 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "0805W8F1503T5E"
 			(at 175.26 81.28 0)
 			(hide yes)
@@ -15633,7 +14643,7 @@
 			(uuid "a2646a2c-0607-521f-8bcd-e66211b71b99")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "R10")
 					(unit 1)
@@ -15705,28 +14715,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "test point tp"
-			(at 195.58 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Pin* Test*"
-			(at 195.58 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "TestPoint_Pad_D1.5mm"
 			(at 195.58 71.12 0)
 			(hide yes)
@@ -15764,7 +14752,7 @@
 			(uuid "e290b22e-dd7c-5cfa-8c4f-3bf122ba92d2")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "TP2")
 					(unit 1)
@@ -15836,28 +14824,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "R res resistor"
-			(at 205.74 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "R_*"
-			(at 205.74 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "0805W8F1003T5E"
 			(at 205.74 40.64 0)
 			(hide yes)
@@ -15898,7 +14864,7 @@
 			(uuid "067f9279-ac06-5957-b9c1-74bd28c07a33")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "R4")
 					(unit 1)
@@ -15970,28 +14936,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "diode Schottky"
-			(at 91.44 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "D*SMA*"
-			(at 91.44 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "SS14"
 			(at 91.44 27.94 0)
 			(hide yes)
@@ -16032,7 +14976,7 @@
 			(uuid "637c5528-ffcb-5a58-8b02-355298c15bb4")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "D1")
 					(unit 1)
@@ -16162,7 +15106,7 @@
 			(uuid "6a7b928c-d358-57fc-88e8-96845d28eb2d")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "U4")
 					(unit 1)
@@ -16234,28 +15178,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "test point tp"
-			(at 223.52 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Pin* Test*"
-			(at 223.52 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "TestPoint_Pad_D1.5mm"
 			(at 223.52 71.12 0)
 			(hide yes)
@@ -16293,7 +15215,7 @@
 			(uuid "3edb123e-940d-5322-95d1-347a717c4d2b")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "TP5")
 					(unit 1)
@@ -16365,28 +15287,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "R res resistor"
-			(at 60.96 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "R_*"
-			(at 60.96 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "0805W8F1003T5E"
 			(at 60.96 251.46 0)
 			(hide yes)
@@ -16427,7 +15327,7 @@
 			(uuid "e45f5e00-bdec-585a-91e9-b1c193e7759f")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "R13")
 					(unit 1)
@@ -16500,22 +15400,11 @@
 				)
 			)
 		)
-		(property "ki_keywords" "flag power"
-			(at 236.22 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "1697e398-8575-59cf-85d9-3df62f260272")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "#FLG01")
 					(unit 1)
@@ -16589,28 +15478,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "cap capacitor"
-			(at 530.86 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 530.86 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "CL21B103KBANNNC"
 			(at 530.86 251.46 0)
 			(hide yes)
@@ -16651,7 +15518,7 @@
 			(uuid "50b403c4-6965-5b28-9c42-b06b3ef2437c")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "C19")
 					(unit 1)
@@ -16725,28 +15592,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "cap capacitor"
-			(at 71.12 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 71.12 246.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "CL21A106KAYNNNE"
 			(at 71.12 246.38 0)
 			(hide yes)
@@ -16787,7 +15632,7 @@
 			(uuid "021f3a45-cf01-5199-b3c8-416694b5103f")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "C12")
 					(unit 1)
@@ -16861,28 +15706,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "cap capacitor"
-			(at 226.06 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 226.06 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "CL21A106KAYNNNE"
 			(at 226.06 35.56 0)
 			(hide yes)
@@ -16923,7 +15746,7 @@
 			(uuid "e8dd367d-666f-540d-93ef-ee18bebb6cf2")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "C2")
 					(unit 1)
@@ -16964,7 +15787,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6_HandSoldering"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6_Handsoldering"
 			(at 59.69 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -16990,28 +15813,6 @@
 			)
 		)
 		(property "Description" "USB 2.0 ESD protection"
-			(at 58.42 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "usb ethernet video"
-			(at 58.42 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "SOT?23*"
 			(at 58.42 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -17074,7 +15875,7 @@
 			(uuid "34bee989-b660-5a59-b082-89e4c9162e11")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "U6")
 					(unit 1)
@@ -17146,28 +15947,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "R res resistor"
-			(at 165.1 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "R_*"
-			(at 165.1 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "0805W8F1003T5E"
 			(at 165.1 73.66 0)
 			(hide yes)
@@ -17208,7 +15987,7 @@
 			(uuid "9edaaf74-46bc-5364-9a25-04e1c3688315")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "R9")
 					(unit 1)
@@ -17282,28 +16061,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "cap capacitor"
-			(at 104.14 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 104.14 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "CL21A226MAQNNNE"
 			(at 104.14 73.66 0)
 			(hide yes)
@@ -17344,7 +16101,7 @@
 			(uuid "4cb85e46-f049-5b07-9a2e-8e67d1ec8fd3")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "C4")
 					(unit 1)
@@ -17416,28 +16173,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "R res resistor"
-			(at 292.1 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "R_*"
-			(at 292.1 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "0805W8F1000T5E"
 			(at 292.1 35.56 0)
 			(hide yes)
@@ -17478,7 +16213,7 @@
 			(uuid "e61ef5f9-d303-5de9-a7f6-a32229c6dfc6")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "R5")
 					(unit 1)
@@ -17551,22 +16286,11 @@
 				)
 			)
 		)
-		(property "ki_keywords" "flag power"
-			(at 266.7 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "b850cf85-b381-5eaa-89cf-ce7886867cb8")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "#FLG03")
 					(unit 1)
@@ -17640,28 +16364,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "cap capacitor"
-			(at 114.3 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 114.3 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "CC0805KRX7R9BB104"
 			(at 114.3 73.66 0)
 			(hide yes)
@@ -17702,7 +16404,7 @@
 			(uuid "d8ff2e1b-30d2-5ff4-b924-74eea79dc83b")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "C5")
 					(unit 1)
@@ -17776,28 +16478,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "cap capacitor"
-			(at 467.36 248.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 467.36 248.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "CL21B103KBANNNC"
 			(at 467.36 248.92 0)
 			(hide yes)
@@ -17838,7 +16518,7 @@
 			(uuid "6a87348f-d026-5009-bc6d-cccd607fe1ef")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "C17")
 					(unit 1)
@@ -17971,7 +16651,7 @@
 			(uuid "876ea6c0-69a6-51fe-957e-4e62e9f4e48a")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "U2")
 					(unit 1)
@@ -18043,28 +16723,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "R res resistor"
-			(at 447.04 248.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "R_*"
-			(at 447.04 248.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "0805W8F1002T5E"
 			(at 447.04 248.92 0)
 			(hide yes)
@@ -18105,7 +16763,7 @@
 			(uuid "73cf0a92-4668-50f6-a2be-3f29dcffcfe7")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "R20")
 					(unit 1)
@@ -18177,28 +16835,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "R res resistor"
-			(at 426.72 248.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "R_*"
-			(at 426.72 248.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "0805W8F1002T5E"
 			(at 426.72 248.92 0)
 			(hide yes)
@@ -18239,7 +16875,7 @@
 			(uuid "9ffa1317-6c4c-56bc-bc2a-03130ba35815")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "R18")
 					(unit 1)
@@ -18313,28 +16949,6 @@
 				)
 			)
 		)
-		(property "ki_keywords" "cap capacitor"
-			(at 444.5 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 444.5 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "CL21B105KBFNNNE"
 			(at 444.5 33.02 0)
 			(hide yes)
@@ -18375,7 +16989,7 @@
 			(uuid "5ccf0cd8-dbba-52c0-b6d0-107bb470f282")
 		)
 		(instances
-			(project ""
+			(project "paraIntercom"
 				(path "/fa6d4143-e1ce-5877-aa48-7a625b63c0f2"
 					(reference "C11")
 					(unit 1)

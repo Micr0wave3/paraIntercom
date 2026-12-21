@@ -14,7 +14,7 @@ C0805 = "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 SOIC8_EP = "Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm_ThermalVias"
 SOT23 = "Package_TO_SOT_SMD:SOT-23_Handsoldering"
 SOT23_5 = "Package_TO_SOT_SMD:SOT-23-5_HandSoldering"
-SOT23_6 = "Package_TO_SOT_SMD:SOT-23-6_HandSoldering"
+SOT23_6 = "Package_TO_SOT_SMD:SOT-23-6_Handsoldering"
 
 
 @dataclass
@@ -171,7 +171,7 @@ for ref, value in (("SW2", "BOOT"), ("SW3", "RESET")):
 _add("J6", "Connector_Generic:Conn_01x04", "DEBUG UART",
      "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
      "1x4 2.54 mm pin header", "generic", "",
-     "Debug UART header (not fitted)", region="MCU", DNP="yes")
+     "Debug UART header (not fitted)", side="B", region="MCU", DNP="yes")
 
 # GPIO table: net -> ESP32-S3 GPIO number (single source for pins.h).
 GPIO = {

@@ -233,6 +233,8 @@ def instance_node(item, root_uuid):
         values["Description"] = part.fields.get("Description", "")
     for prop in sexpr.find_all(item.symbol, "property"):
         name = str(prop[1])
+        if name.startswith("ki_"):     # library-only (keywords, footprint filters)
+            continue
         new = copy.deepcopy(prop)
         if name in values:
             new[2] = q(values.pop(name))
@@ -350,11 +352,17 @@ def write_project(root_uuid):
             "meta": {"version": 4},
             "net_colors": None,
             "netclass_assignments": None,
-            "netclass_patterns": [{"netclass": "Power", "pattern": n} for n in POWER_NETS],
+            "netclass_patterns": [{"netclass": "Power", "pattern": "/" + n} for n in POWER_NETS],
         },
         "sheets": [[root_uuid, "Root"]],
         "text_variables": {},
     }
+    # Keep what KiCad added (board design rules saved by gen_pcb.py, etc.).
+    if os.path.exists(PRO_PATH):
+        with open(PRO_PATH, encoding="utf-8") as f:
+            existing = json.load(f)
+        existing.update(project)
+        project = existing
     with open(PRO_PATH, "w", encoding="utf-8", newline="\n") as f:
         json.dump(project, f, indent=2)
         f.write("\n")
