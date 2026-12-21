@@ -51,7 +51,7 @@ def test_build_outputs():
         lo, hi = scad.stl_bbox(path)
         assert all(h - l <= BED for l, h in zip(lo, hi)), part
         assert lo[2] == pytest.approx(0, abs=0.01), part + " is not on the bed"
-    for view in ("front", "back", "exploded"):
+    for view in ("hero", "front", "back", "exploded"):
         assert os.path.getsize(os.path.join(RENDERS, view + ".png")) > 10000, view
 
 

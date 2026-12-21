@@ -9,7 +9,8 @@
 // ---- shell -----------------------------------------------------------------
 CASE_W = 100;          // front outline width
 CASE_H = 165;          // front outline height
-CASE_D = 40;           // overall depth (front face to back of the back cover)
+CASE_D = 40;           // body depth (front face to back of the back cover); the
+                       // nameplate band stands BAND_T proud of the face on top
 CHAMFER = 15;          // bottom-right corner chamfer (line x + y = 250)
 WALL = 2.5;            // side walls and back cover
 FACE = 2.0;            // front face thickness
@@ -43,7 +44,8 @@ SPK_DEPTH = 22;        // speaker depth, maximum
 // ---- knob (EC11 under a flush disc) ----------------------------------------
 KNOB_C = [88, 12];
 KNOB_D = 30;
-KNOB_T = 5;            // disc thickness, top flush with the face at Z = 0
+KNOB_T = 5;            // disc thickness
+KNOB_TOP_Z = -1.5;     // = -BAND_T: the knob top is flush with the band's front
 KNOB_RIM = 3;          // rim exposed past the top and right edges
 
 // ---- OLED, mic, USB ----------------------------------------------------------
@@ -74,7 +76,14 @@ SPK_FLANGE = 2.5;              // speaker frame flange thickness
 
 // ---- construction (Task 8 design) ---------------------------------------------
 SHELL_D = 32;          // front shell depth; the back cover closes Z 32-40
-BAND_T = 1.5;          // nameplate band thickness = depth of its recess
+BAND_T = 1.5;          // nameplate band thickness: glued proud on the flat face
+                       // (a recess would leave the shell's top floating when
+                       // it prints face down)
+BAND_PIN_D = 3;        // two locating pins on the band's back, into blind holes
+BAND_PIN_L = 1;
+BAND_PINS = [[5, 19.5], [66.5, 19.5]];
+FRONT_CHAMFER = 0.6;   // 45-degree chamfer on the bed-side front edges (hides the
+                       // first layer's squish)
 RIB_W = 2;             // left-edge ribs: width, pitch, span, height proud
 RIB_PITCH = 10;
 RIB_Y = [49, 155];

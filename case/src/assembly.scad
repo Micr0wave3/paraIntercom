@@ -39,13 +39,22 @@ module keycap_model() {
     }
 }
 
-module oled_model() {
-    c = [OLED_C[0] + OLED_AA_OFF[0], OLED_C[1] + OLED_AA_OFF[1]];
-    color("#05080a") translate([c[0], c[1], BAND_T + FACE + OLED_GLASS_T / 2])
+OLED_AC = [OLED_C[0] + OLED_AA_OFF[0], OLED_C[1] + OLED_AA_OFF[1]];
+OLED_ROWS = [[-3.2, 12, "#e6e6e6"], [0, 17, "#8c8c8c"], [2.8, 8, "#8c8c8c"]];
+
+module oled_glass_model() {
+    translate([OLED_AC[0], OLED_AC[1], FACE + OLED_GLASS_T / 2])
         cube([OLED_AA[0] + 5, OLED_AA[1] + 8, OLED_GLASS_T], center = true);
-    for (row = [[-3.2, 12, "#e6e6e6"], [0, 17, "#8c8c8c"], [2.8, 8, "#8c8c8c"]])
-        color(row[2]) translate([c[0] - OLED_AA[0] / 2 + 1.5, c[1] + row[0] - 0.9, BAND_T + FACE - 0.15])
-            cube([row[1], 1.8, 0.1]);
+}
+
+module oled_row_model(row) {     // a line of lit pixels, just in front of the glass
+    translate([OLED_AC[0] - OLED_AA[0] / 2 + 1.5, OLED_AC[1] + row[0] - 0.9, FACE - 0.15])
+        cube([row[1], 1.8, 0.1]);
+}
+
+module oled_model() {
+    color("#05080a") oled_glass_model();
+    for (row = OLED_ROWS) color(row[2]) oled_row_model(row);
 }
 
 // USB-C breakout, upright: board under the receptacle, receptacle mouth at
@@ -97,6 +106,10 @@ module part(name) {
     else if (name == "mx_body") mx_body();
     else if (name == "shell_and_clamp") { front_shell(detail = DETAIL); speaker_clamp(); }
     else if (name == "band_and_shell") { front_shell(detail = DETAIL); nameplate(detail = DETAIL); }
+    else if (name == "keycap") keycap_model();
+    else if (name == "oled_glass") oled_glass_model();
+    else if (name == "oled_text") oled_row_model(OLED_ROWS[0]);
+    else if (name == "oled_text_dim") for (row = [OLED_ROWS[1], OLED_ROWS[2]]) oled_row_model(row);
     else if (name == "selftest_a") translate([0, 0, 0]) cube(10);
     else if (name == "selftest_b") translate([9, 0, 0]) cube(10);
     else assert(false, str("unknown part ", name));

@@ -81,6 +81,8 @@ def test_unknown_check_is_an_error(tmp_path):
 
 def test_knob_flush(stls):
     lo, hi = scad.stl_bbox(stls["knob"])
-    assert lo[2] == pytest.approx(0, abs=0.1)              # top flush with the face
+    band_lo, _ = scad.stl_bbox(stls["nameplate"])
+    assert band_lo[2] == pytest.approx(-1.5, abs=0.01)     # the band stands 1.5 proud of the face
+    assert lo[2] == pytest.approx(band_lo[2], abs=0.1)     # knob top flush with the band
     assert hi[0] - 100 == pytest.approx(3, abs=0.2)        # rim past the right edge
     assert 0 - lo[1] == pytest.approx(3, abs=0.2)          # rim past the top edge

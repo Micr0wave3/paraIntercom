@@ -7,11 +7,15 @@ internet or phone app needed. Everything here is generated from source: the
 KiCad 10 schematic and 2-layer PCB, the BOM, a parametric OpenSCAD case and
 the ESP-IDF firmware.
 
-![Front of the case](case/renders/front.png)
+<p align="center"><img src="case/renders/hero.png" alt="paraIntercom, front three-quarter view" width="440"></p>
 
-| PCB top | PCB bottom | Case, exploded |
-|---------|------------|----------------|
-| ![PCB top](hardware/fab/render-top.png) | ![PCB bottom](hardware/fab/render-bottom.png) | ![Exploded case](case/renders/exploded.png) |
+| Front | Back | Exploded |
+|-------|------|----------|
+| ![Front of the case](case/renders/front.png) | ![Back of the case, keyhole slots and USB-C](case/renders/back.png) | ![Exploded case from behind](case/renders/exploded.png) |
+
+| PCB top | PCB bottom |
+|---------|------------|
+| ![PCB top](hardware/fab/render-top.png) | ![PCB bottom](hardware/fab/render-bottom.png) |
 
 > **Status:** the design, files and firmware are complete and every
 > automated check passes, but no unit has been built yet. Build one, run
@@ -57,7 +61,7 @@ hardware/
 case/
   src/                    parametric OpenSCAD source (params.scad: sizes)
   stl/                    printable parts, in print orientation
-  renders/                front, back and exploded views
+  renders/                hero, front, back and exploded views
 firmware/                 ESP-IDF project
   components/pi_core/     protocol, call flow, UI logic (host-tested)
   components/pi_board/    drivers: power, knob/key, audio, display
