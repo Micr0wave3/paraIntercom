@@ -22,7 +22,7 @@
 - Audio: 16 kHz, 16-bit mono PCM, 20 ms frames (320 samples), UDP port 47800.
 - Every case part prints face-down without supports and fits a 180 × 180 × 180 mm bed.
 - Repo layout as in spec §8. Licence MIT.
-- Tool paths (overridable by env vars of the same name): `KICAD_BIN=C:\Program Files\KiCad\10.0\bin`, `FREEROUTING_JAR=C:\Users\aliak\tools\freerouting\freerouting-2.6.0.jar`, `OPENSCAD=openscad` (on PATH), `ZIG=zig`.
+- Tool paths (overridable by env vars of the same name): `KICAD_BIN=C:\Program Files\KiCad\10.0\bin`, `FREEROUTING_JAR=%USERPROFILE%\tools\freerouting\freerouting-2.6.0.jar`, `OPENSCAD=openscad` (on PATH), `ZIG=zig`.
 
 ### Mechanical contract (shared by PCB and case; all mm)
 
@@ -70,11 +70,11 @@ Case frame: X right, Y down, origin = top-left corner of the front face seen fro
 
 The owner has authorised installing OpenSCAD, ESP-IDF, Java and Freerouting.
 
-- [ ] **Step 1:** `git init -b main` in `C:\Users\aliak\Desktop\paraIntercom`; `git remote add origin https://github.com/Micr0wave3/paraIntercom.git`.
+- [ ] **Step 1:** `git init -b main` in `the project folder`; `git remote add origin https://github.com/Micr0wave3/paraIntercom.git`.
 - [ ] **Step 2:** Write `.gitignore`: `.superpowers/`, `__pycache__/`, `.pytest_cache/`, `*-backups/`, `*.kicad_prl`, `fp-info-cache`, `*.lck`, `hardware/build/`, `case/build/`, `firmware/build/`, `firmware/managed_components/`, `firmware/sdkconfig`, `firmware/sdkconfig.old`, `firmware/test_host/build/`. Write `LICENSE` (MIT, copyright "2026 Micr0wave3"). Write `README.md` with a one-paragraph description and the repo layout from spec §8 (filled in by Task 19).
 - [ ] **Step 3: Write the failing test** `tests/test_env.py::test_all_tools_found`: calls `find_tools()` and asserts every key is present and the path exists; `test_kicad_version` runs `kicad-cli version` and asserts it starts with `10.`; `test_java_version` runs `java -version` and asserts major ≥ 25; `test_pcbnew_importable` runs the KiCad Python with `-c "import pcbnew"` and asserts exit 0.
 - [ ] **Step 4:** Run `python -m pip install pytest` then `python -m pytest tests/test_env.py -v`. Expected: FAIL (tools missing / `check_env` missing).
-- [ ] **Step 5: Install tools** (each via winget, `--accept-package-agreements --accept-source-agreements`): `Microsoft.OpenJDK.25`, `OpenSCAD.OpenSCAD.Nightly`, `zig.zig`, `Espressif.EIM-CLI`. Download `freerouting-2.6.0.jar` (63.2 MB) from the official release `https://github.com/freerouting/freerouting/releases/tag/v2.6.0` to `C:\Users\aliak\tools\freerouting\` and verify SHA-256 `a2929fe37767a71d119f52ac99a1615a9aa2b0538742fa514ddafd72a7785729` before use. Install ESP-IDF v5.5 (latest v5.5.x patch) with EIM (check `eim install --help` for the version flag) and record the generated PowerShell activation script path.
+- [ ] **Step 5: Install tools** (each via winget, `--accept-package-agreements --accept-source-agreements`): `Microsoft.OpenJDK.25`, `OpenSCAD.OpenSCAD.Nightly`, `zig.zig`, `Espressif.EIM-CLI`. Download `freerouting-2.6.0.jar` (63.2 MB) from the official release `https://github.com/freerouting/freerouting/releases/tag/v2.6.0` to `%USERPROFILE%\tools\freerouting\` and verify SHA-256 `a2929fe37767a71d119f52ac99a1615a9aa2b0538742fa514ddafd72a7785729` before use. Install ESP-IDF v5.5 (latest v5.5.x patch) with EIM (check `eim install --help` for the version flag) and record the generated PowerShell activation script path.
 - [ ] **Step 6:** Implement `tools/check_env.py` (`find_tools()`, `ToolMissing`, `run(cmd, **kw) -> CompletedProcess` helper that raises with stderr on non-zero). Look up each tool from its env var, then PATH, then the known install locations (winget/EIM defaults); `idf_activate` is the EIM activation script.
 - [ ] **Step 7:** Run `python -m pytest tests/test_env.py -v`. Expected: 4 passed.
 - [ ] **Step 8: Commit** `git add -A` (only these files plus docs) and `git commit -m "Bootstrap repo: spec, plan, toolchain check"`.

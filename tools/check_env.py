@@ -64,9 +64,9 @@ def find_tools():
         patterns=[r"C:\Program Files\Microsoft\jdk-25*\bin\java.exe"])
     tools["freerouting_jar"] = _locate(
         "freerouting_jar",
-        r"Download freerouting-2.6.0.jar to C:\Users\aliak\tools\freerouting",
+        "Download freerouting-2.6.0.jar to " + os.path.join(os.path.expanduser("~"), "tools", "freerouting"),
         env="FREEROUTING_JAR",
-        patterns=[r"C:\Users\aliak\tools\freerouting\freerouting-2.6.0.jar"])
+        patterns=[os.path.join(os.path.expanduser("~"), "tools", "freerouting", "freerouting-2.6.0.jar")])
     tools["openscad"] = _locate(
         "openscad", "winget install OpenSCAD.OpenSCAD (2021.01)",
         env="OPENSCAD", exe="openscad.com",
