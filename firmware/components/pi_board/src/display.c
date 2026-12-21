@@ -26,6 +26,7 @@ static esp_lcd_panel_io_handle_t io;
 static esp_lcd_panel_handle_t panel;
 static lv_obj_t *top_left, *top_right, *body, *foot;
 static bool on;
+static bool dimmed;
 
 static void panel_start(void)
 {
@@ -33,6 +34,7 @@ static void panel_start(void)
     ESP_ERROR_CHECK(esp_lcd_panel_init(panel));
     ESP_ERROR_CHECK(esp_lcd_panel_mirror(panel, ROTATE_180, ROTATE_180));
     ESP_ERROR_CHECK(esp_lcd_panel_disp_on_off(panel, true));
+    dimmed = false;                /* init restores full contrast */
 }
 
 static lv_obj_t *label(const lv_font_t *font, lv_align_t align, int y, int width, lv_label_long_mode_t mode)
@@ -123,19 +125,28 @@ void display_set_on(bool want)
 
 void display_set_dim(bool dim)
 {
-    if (!on)
+    if (!on || dim == dimmed)
         return;
+    dimmed = dim;
     uint8_t contrast = dim ? 0x01 : 0xCF;
     esp_lcd_panel_io_tx_param(io, 0x81, &contrast, 1);
+}
+
+/* Labels change only when their text does, so an unchanged screen costs
+ * no redraw and no I2C traffic. */
+static void set_one(lv_obj_t *l, const char *text)
+{
+    if (strcmp(lv_label_get_text(l), text) != 0)
+        lv_label_set_text(l, text);
 }
 
 static void set_texts(const char *tl, const char *tr, const char *b, const char *f)
 {
     lvgl_port_lock(0);
-    lv_label_set_text(top_left, tl);
-    lv_label_set_text(top_right, tr);
-    lv_label_set_text(body, b);
-    lv_label_set_text(foot, f);
+    set_one(top_left, tl);
+    set_one(top_right, tr);
+    set_one(body, b);
+    set_one(foot, f);
     lvgl_port_unlock();
 }
 
