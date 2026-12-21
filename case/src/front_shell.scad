@@ -27,8 +27,7 @@ module face_and_walls() {
     }
     linear_extrude(SHELL_D) {
         difference() { outline_2d(); inner_2d(); }
-        for (y = [RIB_Y[0] : RIB_PITCH : RIB_Y[1] - RIB_W])
-            translate([-RIB_H, y]) square([RIB_H + 0.01, RIB_W]);
+        ribs_2d();
     }
 }
 
@@ -139,6 +138,16 @@ module grille_cuts() {
     }
 }
 
+// USB-C opening in the bottom wall: a snug hole for the receptacle (glued in;
+// the back cover's backstop takes the plug-in force) and a counterbore from
+// outside so plug overmoulds seat fully.
+module usb_cuts() {
+    translate([USB_X, CASE_H - WALL - 1, USB_Z]) rotate([-90, 0, 0])
+        linear_extrude(WALL + 2) rounded_square(USB_HOLE, USB_HOLE[1] / 2 - 0.01);   // stadium
+    translate([USB_X, CASE_H - USB_PLUG_POCKET[2], USB_Z]) rotate([-90, 0, 0])
+        linear_extrude(USB_PLUG_POCKET[2] + 1) rounded_square([USB_PLUG_POCKET[0], USB_PLUG_POCKET[1]], 2.5);
+}
+
 module rib_grooves() {
     for (y = [RIB_Y[0] : RIB_PITCH : RIB_Y[1] - RIB_W]) translate([3, y, -1]) cube([5.5, RIB_W, 1.6]);
 }
@@ -169,6 +178,7 @@ module front_shell(detail = true) {
         for (c = COVER_BOSSES) translate([c[0], c[1], SHELL_D - INSERT_DEPTH])
             cylinder(d = INSERT_D, h = INSERT_DEPTH + 1, $fn = 24);
         clamp_at() translate([0, 0, 1.0]) cylinder(d = PILOT_D, h = 10, $fn = 12);
+        usb_cuts();
         if (detail) { grille_cuts(); rib_grooves(); }
     }
 }

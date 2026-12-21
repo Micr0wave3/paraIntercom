@@ -119,6 +119,23 @@ ENC_NUT_AF = 9.5;      // M7 nut across flats
 ENC_BUSH_L = 5;        // threaded bushing length
 ENC_FLOOR_T = 2;       // encoder mounting floor
 
+// ---- back cover and USB (Task 9 design) ---------------------------------------
+USB_RECEPT = [8.94, 7.35, 3.26];  // USB-C receptacle: width, length, height
+USB_HOLE = [9.2, 3.5];            // snug hole for the receptacle (glue it in)
+USB_PLUG_POCKET = [12.6, 7.0, 2.0];  // outside counterbore for plug overmoulds
+KEYHOLES = [[50, 37.5], [50, 127.5]];  // screw rest points: 90 apart, centred
+KEY_HEAD_D = 8;                   // keyhole: head hole, slot width and length
+KEY_SLOT_W = 4;
+KEY_SLOT_L = 10;
+KEY_CAVITY = 3;                   // head room behind the slot
+COVER_SCREW_D = 3.4;              // M3 clearance
+COVER_CBORE_D = 6.5;              // counterbore for the M3 x 8 heads
+COVER_UNDER_HEAD = 2;             // cover material under the screw head
+VENTS = [8, 22, 80, 92];          // vent slots: x0, x1, y0, y1 (over the charger)
+VENT_W = 1.6;
+VENT_PITCH = 3;
+BAT_MARK_C = [15.5, 125];         // arrow base; arrow and "+" point to the cell's + end (y 72)
+
 // ---- printing ----------------------------------------------------------------
 FIT = 0.3;             // clearance added to every mating fit
 $fn = 64;

@@ -51,7 +51,8 @@ def interference_volume(check, tmp_path, **defines):
         scad.render(os.path.join(SRC, "assembly.scad"), out,
                     {"CHECK": check, "DETAIL": False, **defines})
     except subprocess.CalledProcessError as e:      # an empty result is not exported
-        if "top level object is empty" in ((e.stdout or "") + (e.stderr or "")).lower():
+        log = (e.stdout or "") + (e.stderr or "")
+        if "ERROR:" not in log and "top level object is empty" in log.lower():
             return 0.0
         raise
     if not os.path.exists(out) or os.path.getsize(out) == 0:
@@ -69,6 +70,13 @@ def test_interference_check_detects_overlap(tmp_path):
     assert interference_volume("selftest_overlap", tmp_path) > 1
     # the real geometry: a PCB 0.5 mm too far forward sinks into its bosses
     assert interference_volume("pcb_vs_shell", tmp_path, PCB_SHIFT=-0.5) > 1
+
+
+def test_unknown_check_is_an_error(tmp_path):
+    # OpenSCAD also prints "top level object is empty" after an ERROR (a
+    # failed assert); that must not read as "no interference".
+    with pytest.raises(subprocess.CalledProcessError):
+        interference_volume("no_such_check", tmp_path)
 
 
 def test_knob_flush(stls):

@@ -29,3 +29,9 @@ module slot_ring(r, w, n, b) {
             translate([r - w, -b / 2]) square([2 * w, b]);
     }
 }
+
+// Left-edge ribs, RIB_H proud of the outline
+module ribs_2d() {
+    for (y = [RIB_Y[0] : RIB_PITCH : RIB_Y[1] - RIB_W])
+        translate([-RIB_H, y]) square([RIB_H + 0.01, RIB_W]);
+}

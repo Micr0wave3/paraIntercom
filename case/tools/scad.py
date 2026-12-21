@@ -73,3 +73,21 @@ def stl_volume(path):
                   - a[1] * (b[0] * c[2] - b[2] * c[0])
                   + a[2] * (b[0] * c[1] - b[1] * c[0]))
     return total / 6.0
+
+
+def read_triangles(path):
+    """The triangles of an ASCII or binary STL as [[(x, y, z)] * 3]."""
+    return [[tuple(p) for p in tri] for tri in _triangles(path)]
+
+
+def write_stl(path, triangles, name=b"paraIntercom"):
+    """Write a binary STL (normals recomputed)."""
+    with open(path, "wb") as f:
+        f.write(name.ljust(80, b" ")[:80])
+        f.write(struct.pack("<I", len(triangles)))
+        for a, b, c in triangles:
+            u = [b[i] - a[i] for i in range(3)]
+            v = [c[i] - a[i] for i in range(3)]
+            n = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]]
+            length = sum(x * x for x in n) ** 0.5 or 1.0
+            f.write(struct.pack("<12fH", *[x / length for x in n], *a, *b, *c, 0))

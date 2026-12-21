@@ -6,12 +6,14 @@
 //   openscad -D 'CHECK="pcb_vs_shell"' -o x.stl assembly.scad
 // A CHECK renders the intersection of two parts: zero volume = no collision.
 include <board.scad>
+include <shapes.scad>
 use <front_shell.scad>
 use <nameplate.scad>
 use <bezel.scad>
 use <lens.scad>
 use <knob.scad>
 use <speaker_clamp.scad>
+use <back_cover.scad>
 
 PART = "";
 CHECK = "";
@@ -46,6 +48,34 @@ module oled_model() {
             cube([row[1], 1.8, 0.1]);
 }
 
+// USB-C breakout, upright: board under the receptacle, receptacle mouth at
+// the bottom wall's inner surface
+module usb_receptacle() {      // stadium-shaped shell, reaching into the wall hole
+    translate([USB_X, CASE_H - WALL - USB_RECEPT[1], USB_Z]) rotate([-90, 0, 0])
+        linear_extrude(USB_RECEPT[1] + WALL - 0.3)
+            rounded_square([USB_RECEPT[0], USB_RECEPT[2]], USB_RECEPT[2] / 2 - 0.01);
+}
+
+module usb_breakout_model() {
+    usb_receptacle();
+    translate([USB_X - USB_MOD[0] / 2, CASE_H - WALL - USB_MOD[1], USB_Z - USB_RECEPT[2] / 2 - 1.6])
+        cube([USB_MOD[0], USB_MOD[1] - 0.05, 1.6]);
+}
+
+// A frame 0.1 mm outside the receptacle hole's fit: must touch the wall
+module usb_frame() {
+    translate([USB_X, CASE_H - WALL + 0.1, USB_Z]) rotate([-90, 0, 0]) linear_extrude(0.3)
+        difference() {
+            square([USB_HOLE[0] + 2.2, USB_HOLE[1] + 2.2], center = true);
+            square([USB_HOLE[0] + 0.2, USB_HOLE[1] + 0.2], center = true);
+        }
+}
+
+module battery_model() {
+    for (p = PCB_PARTS_B) if (p[0] == "BT1")
+        translate([p[1], p[2], PCB_Z + PCB_T]) cube([p[3] - p[1], p[4] - p[2], p[5]]);
+}
+
 module part(name) {
     if (name == "front_shell") front_shell(detail = DETAIL);
     else if (name == "nameplate") nameplate(detail = DETAIL);
@@ -53,6 +83,13 @@ module part(name) {
     else if (name == "lens") lens();
     else if (name == "knob") knob();
     else if (name == "speaker_clamp") speaker_clamp();
+    else if (name == "back_cover") back_cover(detail = DETAIL);
+    else if (name == "battery") battery_model();
+    else if (name == "usb_breakout") usb_breakout_model();
+    else if (name == "usb_receptacle") usb_receptacle();
+    else if (name == "board_back") { pcb(); pcb_envelope_back(); }
+    else if (name == "usb_frame") usb_frame();
+    else if (name == "case") { front_shell(detail = DETAIL); back_cover(detail = DETAIL); }
     else if (name == "speaker") speaker_model();
     else if (name == "pcb") translate([0, 0, PCB_SHIFT]) pcb();
     else if (name == "pcb_front") pcb_envelope_front();
@@ -80,8 +117,11 @@ module assembly(explode = 0) {
     color("#0b0b0b") translate([0, 0, -1.5 * explode]) printed("knob");
     color("#2b2b2b") translate([0, 0, 0.5 * explode]) printed("speaker_clamp");
     color("#1f6f43") translate([0, 0, explode]) pcb();
+    color(BLACK) translate([0, 0, 2.5 * explode]) printed("back_cover");
+    color("#2a4a7a") translate([0, 0, 1.5 * explode]) usb_breakout_model();
+    color("#4a4f55") translate([0, 0, 1.5 * explode]) battery_model();
     color("#222222") translate([0, 0, 0.5 * explode]) speaker_model();
-    color("#3a3a3a") translate([0, 0, -2 * explode]) keycap_model();
+    color("#3a3a3a") translate([0, 0, -explode]) keycap_model();
     oled_model();
 }
 
@@ -92,6 +132,13 @@ else if (CHECK == "speaker_vs_pcb") interference("speaker", "pcb");
 else if (CHECK == "knob_vs_band") interference("knob", "band_and_shell");
 else if (CHECK == "switch_vs_plate_ledge") interference("mx_body", "front_shell");
 else if (CHECK == "band_vs_shell") interference("nameplate", "front_shell");
+else if (CHECK == "battery_vs_back_cover") interference("battery", "back_cover");
+else if (CHECK == "pcb_back_parts_vs_back_cover") interference("pcb_back", "back_cover");
+else if (CHECK == "back_cover_vs_shell") interference("back_cover", "front_shell");
+else if (CHECK == "usb_vs_case") interference("usb_breakout", "case");
+else if (CHECK == "usb_vs_board") interference("usb_breakout", "board_back");
+else if (CHECK == "usb_receptacle_vs_shell") interference("usb_receptacle", "front_shell");
+else if (CHECK == "usb_frame_vs_shell") interference("usb_frame", "front_shell");
 else if (CHECK == "selftest_overlap") interference("selftest_a", "selftest_b");
 else if (CHECK != "") assert(false, str("unknown check ", CHECK));
 else if (PART != "") part(PART);

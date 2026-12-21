@@ -20,11 +20,11 @@ SRC = os.path.join(ROOT, "case", "src")
 ASSEMBLY = os.path.join(SRC, "assembly.scad")
 INPLACE = os.path.join(ROOT, "case", "build", "inplace")
 RENDERS = os.path.join(ROOT, "case", "renders")
-PARTS = ["front_shell", "nameplate", "bezel", "lens", "knob", "speaker_clamp"]
+PARTS = ["front_shell", "nameplate", "bezel", "lens", "knob", "speaker_clamp", "back_cover"]
 # OpenSCAD gimbal camera rotations (case frame: X right, Y down, Z into the case)
 VIEWS = {
     "front": {"rot": "180,0,0", "explode": 0},          # seen from the front (-Z)
-    "back": {"rot": "0,0,180", "explode": 0},           # seen from behind (+Z)
+    "back": {"rot": "20,0,195", "explode": 0},          # from behind (+Z), tilted for shading
     "exploded": {"rot": "235,0,25", "explode": 30},     # front-left, parts pulled apart
 }
 
